@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="es" data-title-es="ITRIQ — Professional Show Control para Mac y Windows" data-title-en="ITRIQ — Professional Show Control for Mac and Windows">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ITRIQ — Professional Show Control</title>
+  <meta name="description" content="ITRIQ: control de show profesional para Mac y Windows. Audio, vídeo, timecode, mesas de mezclas, presentaciones, Resolume, vMix, Teams y Zoom, y la pantalla del ponente. Un solo sistema. Cada cue.">
+  <meta property="og:title" content="ITRIQ — Show control reimagined.">
+  <meta property="og:description" content="Audio, vídeo, timecode, mesas, presentaciones, Resolume, vMix, Teams y Zoom. Para Mac y Windows. Un solo sistema. Cada cue.">
+  <meta property="og:image" content="https://itriq.app/img/og.png">
+  <meta property="og:url" content="https://itriq.app">
+  <meta name="theme-color" content="#000000">
+  <!-- Mientras no esté registrada la marca: fuera de los buscadores (quitar al publicar). -->
+  <link rel="icon" type="image/png" href="/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <script>(function(h){h.classList.add("js");if(!location.hash&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))h.classList.add("intro")})(document.documentElement)</script>
+  <link rel="stylesheet" href="/styles.css?v=82">
+</head>
+<body>
+  <div class="flares" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="flash" aria-hidden="true"></div>
+  <div class="playhead" aria-hidden="true"><i></i></div>
+  <div class="tc-hud" aria-hidden="true"><span class="tc-dot"></span><span class="tc">00:00:00:00</span><span class="tc-cue">CUE 1 · Inicio</span></div>
+  <header class="top">
+    <a class="brand" href="/" aria-label="ITRIQ™"><img src="/img/wordmark.svg?v=2" alt="ITRIQ" width="119" height="36"><sup class="tm" aria-hidden="true">™</sup></a>
+    <nav>
+      <a href="#funciones" data-es="Funciones" data-en="Features">Funciones</a>
+      <a href="#pieles" data-es="Pieles" data-en="Skins">Pieles</a>
+      <a href="#modos" data-es="Modos" data-en="Modes">Modos</a>
+      <a href="#programas" data-es="Programas" data-en="Programs">Programas</a>
+      <a href="#presentaciones" data-es="Ponente" data-en="Speaker">Ponente</a>
+      <a href="#mesas" data-es="Mesas" data-en="Desks">Mesas</a>
+      <a href="#pruebalo" data-es="Pruébalo" data-en="Try it">Pruébalo</a>
+      <a href="#descargar" class="nav-cta" data-es="BETA" data-en="BETA">BETA</a>
+      <button class="lang" type="button" aria-label="Idioma / Language">EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" data-cue="Inicio">
+      <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="beam" aria-hidden="true"></div>
+      <div class="hero-secret" aria-hidden="true">
+        <p class="hs-title">Show control <span>reimagined.</span></p>
+        <p class="hs-lead" data-es="Audio, vídeo, timecode, mesas de mezclas y presentaciones en una sola app, nativa en el Mac y también para Windows. Un solo sistema. Cada cue."
+           data-en="Audio, video, timecode, mixing desks and presentations in one app, native on the Mac and also for Windows. One system. Every cue.">Audio, vídeo, timecode, mesas de mezclas y presentaciones en una sola app, nativa en el Mac y también para Windows. Un solo sistema. Cada cue.</p>
+      </div>
+      <div class="logo-stage" id="logo" role="button" tabindex="0" aria-label="Entrar">
+        <svg class="mark" viewBox="-6 -6 132 152" aria-hidden="true">
+          <defs>
+            <linearGradient id="arrowGrad" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#00EBA3" stop-opacity="0"/>
+              <stop offset=".45" stop-color="#00EBA3"/>
+              <stop offset="1" stop-color="#eafff8"/>
+            </linearGradient>
+            <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="2.4" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <g filter="url(#glow)">
+            <path class="t t1" pathLength="1" d="M4.5 66.35 L4.5 4 L113 70 L4.5 136 L4.5 73.65"/>
+            <path class="t t2" pathLength="1" d="M17.1 66.35 L17.1 26.5 L88.8 70 L17.1 113.5 L17.1 73.65"/>
+            <path class="t t3" pathLength="1" d="M29.7 66.35 L29.7 48.8 L64.5 70 L29.7 91.2 L29.7 73.65"/>
+            <polygon class="arrow" points="-40,66.35 33.4,66.35 33.4,55.3 57.5,70 33.4,84.7 33.4,73.65 -40,73.65" fill="url(#arrowGrad)"/>
+          </g>
+          <g class="official" fill="#00EBA3">
+            <polygon points="8.66,66.71 8.7,11.39 108.39,72.1 8.62,130.39 8.66,74.17 0.85,74.17 0.85,142 121.83,72.1 1.01,-2 1.01,66.69"/>
+            <polygon points="21.26,66.69 21.26,33.48 85.72,72.26 21.66,110.23 21.26,74.17 13.97,74.17 13.97,121.68 98.67,72.1 13.97,20.9 13.97,66.69"/>
+            <polygon points="33.41,66.71 33.57,54.52 63.04,72.26 33.4,90.08 33.4,74.17 26.44,74.17 26.68,101.85 75.83,72.1 26.68,42.5 26.44,66.86"/>
+          </g>
+        </svg>
+        <span class="shock" aria-hidden="true"></span>
+        <span class="shock s2" aria-hidden="true"></span>
+      </div>
+      <p class="eyebrow">PROFESSIONAL SHOW CONTROL</p>
+      <h1>Show control<br><span>reimagined.</span></h1>
+      <p class="lead" data-es="Audio, vídeo, timecode, mesas de mezclas y presentaciones en una sola app, nativa en el Mac y también para Windows. Un solo sistema. Cada cue."
+         data-en="Audio, video, timecode, mixing desks and presentations in one app, native on the Mac and also for Windows. One system. Every cue.">
+        Audio, vídeo, timecode, mesas de mezclas y presentaciones en una sola app, nativa en el Mac y también para Windows. Un solo sistema. Cada cue.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#descargar"><img src="/img/play.png" alt="" class="btn-play"><span data-es="Descargar BETA" data-en="Download BETA">Descargar BETA</span></a>
+        <a class="btn ghost" href="#funciones" data-es="Ver qué hace" data-en="See what it does">Ver qué hace</a>
+      </div>
+      <p class="fine" data-es="macOS 14 o posterior · Apple Silicon e Intel · firmada y notarizada por Apple · también para Windows 10 y 11"
+         data-en="macOS 14 or later · Apple Silicon and Intel · signed and notarized by Apple · also for Windows 10 and 11">macOS 14 o posterior · Apple Silicon e Intel · firmada y notarizada por Apple · también para Windows 10 y 11</p>
+    </section>
+
+    <section class="shot" aria-label="ITRIQ">
+      <figure class="frame"><img src="/img/app-lista-2.jpg" data-src-en="/img/app-lista-2-en.jpg" data-alt-en="ITRIQ's cue list with the Rack skin: PLAY, the standby cue, what's playing, the transport keys and the inspector" alt="La lista de cues de ITRIQ con el aspecto Rack: PLAY, el cue en espera, lo que suena, las teclas de transporte y el inspector" width="2000" height="1250"></figure>
+    </section>
+
+    <section class="why" aria-label="ITRIQ">
+      <ul class="why-grid">
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 9h18M8 4v5M16 4v5"/></svg><b>1</b><span data-es="Una sola app para audio, vídeo, timecode, mesas y presentaciones." data-en="One app for audio, video, timecode, desks and presentations.">Una sola app para audio, vídeo, timecode, mesas y presentaciones.</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><b data-es="Al fotograma" data-en="To the frame">Al fotograma</b><span data-es="LTC, MTC y timecode por Art-Net, con el timeline como reloj maestro." data-en="LTC, MTC and Art-Net timecode, with the timeline as the master clock.">LTC, MTC y timecode por Art-Net, con el timeline como reloj maestro.</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="12" height="9" rx="1"/><rect x="10" y="9" width="12" height="9" rx="1"/><path d="M5 20h6"/></svg><b>Mac + Windows</b><span data-es="La misma app en los dos sistemas, con el mismo código de licencia." data-en="The same app on both systems, with the same licence code.">La misma app en los dos sistemas, con el mismo código de licencia.</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b data-es="0 apps" data-en="0 apps">0 apps</b><span data-es="El mando del móvil se abre en el navegador con un código QR: nada que instalar." data-en="The phone remote opens in the browser from a QR code: nothing to install.">El mando del móvil se abre en el navegador con un código QR: nada que instalar.</span></li>
+      </ul>
+      <div class="works">
+        <p class="works-tag" data-es="FUNCIONA CON" data-en="WORKS WITH">FUNCIONA CON</p>
+        <ul class="chips"><li>Resolume</li><li>vMix</li><li>Microsoft Teams</li><li>Zoom</li><li>QLab</li><li>PowerPoint</li><li>Keynote</li><li>NDI®</li><li>Stream Deck</li><li>Loupedeck</li><li>Companion</li><li>Spotify</li><li>Midas</li><li>Behringer</li><li>Yamaha</li><li>Allen &amp; Heath</li></ul>
+      </div>
+    </section>
+
+    <section class="name-strip" aria-labelledby="nombre" data-cue="El nombre">
+      <p id="nombre" class="eyebrow" data-es="EL NOMBRE" data-en="THE NAME">EL NOMBRE</p>
+      <div class="wordbig">
+        <div class="wb-word" aria-hidden="true"><span class="wb-tm">™</span>
+          <span class="wb-l wb-i" aria-hidden="true"><svg class="wb-f" viewBox="20 362 368 1235" fill="url(#wbg-i)"><linearGradient id="wbg-i" gradientUnits="userSpaceOnUse" x1="0" y1="362" x2="0" y2="1597"><stop offset="0" stop-color="#7dffd5"/><stop offset=".55" stop-color="#00EBA3"/><stop offset="1" stop-color="#00a877"/></linearGradient><linearGradient id="wbg-mark" class="wb-mark-g" gradientUnits="userSpaceOnUse" x1="0" y1="362" x2="0" y2="1597"><stop offset="0" stop-color="#7dffd5"/><stop offset=".55" stop-color="#00EBA3"/><stop offset="1" stop-color="#00a877"/></linearGradient><polygon points="275.68 828.2 275.68 1591.55 24.17 1592.13 24.17 828.2"/><polygon class="wb-mark" fill="url(#wbg-mark)" points="47.24 572.67 47.47 406.44 343.36 589.45 47.24 765.16 47.35 596.01 24.17 595.52 24.17 800.15 383.25 589.44 24.65 366.09 24.65 573.16 47.24 572.67"/><polygon class="wb-mark" fill="url(#wbg-mark)" points="84.74 572.08 84.74 472.47 276.06 588.75 85.93 702.62 84.74 594.8 63.1 594.32 63.1 736.96 314.51 588.28 63.1 434.76 63.1 572.08 84.74 572.08"/><polygon class="wb-mark" fill="url(#wbg-mark)" points="120.79 572.56 121.27 535.56 208.77 588.75 120.79 642.19 120.79 594.8 100.12 594.32 100.84 677.48 246.73 588.28 100.84 499.54 100.12 572.56 120.79 572.56"/></svg><svg class="wb-o" viewBox="20 362 368 1235"><polygon points="275.68 828.2 275.68 1591.55 24.17 1592.13 24.17 828.2"/><polygon class="wb-mark" points="47.24 572.67 47.47 406.44 343.36 589.45 47.24 765.16 47.35 596.01 24.17 595.52 24.17 800.15 383.25 589.44 24.65 366.09 24.65 573.16 47.24 572.67"/><polygon class="wb-mark" points="84.74 572.08 84.74 472.47 276.06 588.75 85.93 702.62 84.74 594.8 63.1 594.32 63.1 736.96 314.51 588.28 63.1 434.76 63.1 572.08 84.74 572.08"/><polygon class="wb-mark" points="120.79 572.56 121.27 535.56 208.77 588.75 120.79 642.19 120.79 594.8 100.12 594.32 100.84 677.48 246.73 588.28 100.84 499.54 100.12 572.56 120.79 572.56"/></svg></span>
+          <span class="wb-l wb-tri" aria-hidden="true"><svg class="wb-f" viewBox="410 362 2348 1235" fill="url(#wbg-tri)"><linearGradient id="wbg-tri" gradientUnits="userSpaceOnUse" x1="0" y1="362" x2="0" y2="1597"><stop offset="0" stop-color="#7dffd5"/><stop offset=".55" stop-color="#00EBA3"/><stop offset="1" stop-color="#00a877"/></linearGradient><polygon points="957.26 800.26 957.53 1591.35 698.56 1592.13 698.9 800.32 414.67 800.15 414.67 588.52 509.36 588.44 1239.42 588.52 1239.42 800.15 957.26 800.26"/><path d="M2068.79,1591.63l-286.81-373.25h-142.18s0,373.75,0,373.75h-258.95v-580.72l600.68-.02c22.88,0,42.6-3.58,60.96-14.93,52.68-29.35,70.24-100.24,33.88-149.04-23.58-31.65-55.8-47.8-94.75-47.32l-600.78.04v-211.63l633.75.11c169.81,7.39,313.21,120.17,321.1,299.96,7.96,181.13-113.08,306.27-280.08,330.64l114.51,143.19,41.49,52.27,140.43,176.3-283.27.64Z"/><polygon points="2753.13 1591.13 2493.55 1591.98 2493.5 588.89 2753.07 588.59 2753.13 1591.13"/></svg><svg class="wb-o" viewBox="410 362 2348 1235"><polygon points="957.26 800.26 957.53 1591.35 698.56 1592.13 698.9 800.32 414.67 800.15 414.67 588.52 509.36 588.44 1239.42 588.52 1239.42 800.15 957.26 800.26"/><path d="M2068.79,1591.63l-286.81-373.25h-142.18s0,373.75,0,373.75h-258.95v-580.72l600.68-.02c22.88,0,42.6-3.58,60.96-14.93,52.68-29.35,70.24-100.24,33.88-149.04-23.58-31.65-55.8-47.8-94.75-47.32l-600.78.04v-211.63l633.75.11c169.81,7.39,313.21,120.17,321.1,299.96,7.96,181.13-113.08,306.27-280.08,330.64l114.51,143.19,41.49,52.27,140.43,176.3-283.27.64Z"/><polygon points="2753.13 1591.13 2493.55 1591.98 2493.5 588.89 2753.07 588.59 2753.13 1591.13"/></svg></span>
+          <span class="wb-l wb-q" aria-hidden="true"><svg class="wb-f" viewBox="2887 362 1202 1235" fill="url(#wbg-q)"><linearGradient id="wbg-q" gradientUnits="userSpaceOnUse" x1="0" y1="362" x2="0" y2="1597"><stop offset="0" stop-color="#7dffd5"/><stop offset=".55" stop-color="#00EBA3"/><stop offset="1" stop-color="#00a877"/></linearGradient><path d="M3906.37,1405.52c67.84-81.17,127.29-188.23,135.97-288.75.14-1.59.25-3.19.37-4.78.09-1.15.16-2.28.22-3.43.44-7.45.71-14.84.84-22.2-5.32-275.62-261.29-497.61-576.27-497.61s-572.16,223.03-576.32,499.54c1.74,136.75,63.72,266.94,172.45,360.4,3.45,2.96,6.94,5.89,10.46,8.76,1.71,1.39,3.42,2.77,5.14,4.15,185.17,147.37,462,169.23,676.61,61.09l67.18,69.65h261.97M3727.64,1218.6l-50.79-53.11h-263.37l78.27,81.58,97.49,104.45c-132.64,49.98-284.33,16.09-376.71-87.38-109-122.1-92.04-300.68,31.56-408.19,84.82-73.79,202.95-99.53,315.15-72.3,56.5,13.7,104.45,41.47,145.34,80.83,66.61,64.12,98.31,148.84,90.11,240.45-4.23,47.22-20.86,90.27-51.45,129.77"/><path d="M4043.87,1095.12c0,121.01-48.32,232.1-128.92,319.19-.03.04-.06.07-.1.11-3,3.24-6.04,6.45-9.13,9.61l-8.28-8.03c2.99-3.44,5.96-6.94,8.91-10.47,67.84-81.17,127.29-188.23,135.97-288.75.14-1.59.25-3.19.37-4.78.09-1.15.16-2.28.22-3.43.44-7.45.71-14.84.84-22.2.05,2.92.1,5.84.1,8.76Z"/><polygon points="3464.46 1218.6 3465.19 1218.6 3477.27 1231.55 3464.46 1218.6"/></svg><svg class="wb-o" viewBox="2887 362 1202 1235"><path d="M3906.37,1405.52c67.84-81.17,127.29-188.23,135.97-288.75.14-1.59.25-3.19.37-4.78.09-1.15.16-2.28.22-3.43.44-7.45.71-14.84.84-22.2-5.32-275.62-261.29-497.61-576.27-497.61s-572.16,223.03-576.32,499.54c1.74,136.75,63.72,266.94,172.45,360.4,3.45,2.96,6.94,5.89,10.46,8.76,1.71,1.39,3.42,2.77,5.14,4.15,185.17,147.37,462,169.23,676.61,61.09l67.18,69.65h261.97ZM3727.64,1218.6l-50.79-53.11h-263.37l78.27,81.58,97.49,104.45c-132.64,49.98-284.33,16.09-376.71-87.38-109-122.1-92.04-300.68,31.56-408.19,84.82-73.79,202.95-99.53,315.15-72.3,56.5,13.7,104.45,41.47,145.34,80.83,66.61,64.12,98.31,148.84,90.11,240.45-4.23,47.22-20.86,90.27-51.45,129.77Z"/></svg></span>
+        </div>
+        <div class="wb-defs">
+        <div class="wb-col">
+            <dl class="def"><dt><b>i</b><span>intelligence</span></dt>
+              <dd data-es="Una app que piensa en el show: avisa antes de que algo falle y nunca te deja sin salida."
+                  data-en="An app that thinks about the show: it warns before something fails and never leaves you stuck.">Una app que piensa en el show: avisa antes de que algo falle y nunca te deja sin salida.</dd></dl></div>
+        <div class="wb-col">
+            <dl class="def"><dt><b>tri</b><span data-es="tres mundos" data-en="three worlds">tres mundos</span></dt>
+              <dd data-es="Imagen, sonido y vídeo, juntos en un solo sistema."
+                  data-en="Picture, sound and video, together in one system.">Imagen, sonido y vídeo, juntos en un solo sistema.</dd></dl></div>
+        <div class="wb-col">
+            <dl class="def"><dt><b>q</b><span data-es="el momento justo" data-en="the exact moment">el momento justo</span></dt>
+              <dd data-es="Se lee «cu», como cue: cada momento del show, listo en su sitio. Pulsas PLAY y ocurre, ni un frame antes ni uno después."
+                  data-en="Say it «cue»: every moment of the show, ready in its place. Hit PLAY and it happens, not a frame early, not a frame late.">Se lee «cu», como cue: cada momento del show, listo en su sitio. Pulsas PLAY y ocurre, ni un frame antes ni uno después.</dd></dl></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="funciones" class="section" data-cue="Funciones">
+      <h2 data-es="Todo el show, en una pantalla" data-en="The whole show, on one screen">Todo el show, en una pantalla</h2>
+      <p class="section-lead" data-es="Pensada para teatro, eventos, televisión y conciertos: lo que suena, lo que se ve y lo que viene después, siempre a la vista."
+         data-en="Built for theatre, events, TV and concerts: what plays, what shows and what comes next, always in sight.">
+        Pensada para teatro, eventos, televisión y conciertos: lo que suena, lo que se ve y lo que viene después, siempre a la vista.</p>
+      <div class="rack" role="list">
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">AUD-1</span></div>
+          <div class="u-body"><h3 data-es="Audio sin miedo" data-en="Fearless audio">Audio sin miedo</h3><p data-es="Cues con fundidos, bucles, carpetas, envolventes y EQ. Pre-escucha por auriculares, salidas múltiples y repatcheo automático si cambias de tarjeta." data-en="Cues with fades, loops, folders, envelopes and EQ. Headphone pre-listen, multiple outputs and automatic repatching when the interface changes."> Cues con fundidos, bucles, carpetas, envolventes y EQ. Pre-escucha por auriculares, salidas múltiples y repatcheo automático si cambias de tarjeta.</p></div>
+          <div class="u-disp wave" aria-hidden="true"></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">VID-2</span></div>
+          <div class="u-body"><h3 data-es="Vídeo y pantallas" data-en="Video and screens">Vídeo y pantallas</h3><p data-es="Vídeos, imágenes y textos en varias salidas, con mapeo, máscaras, LUTs y fundidos. Entradas de cámara, captura de pantalla y NDI®." data-en="Videos, stills and titles on several outputs, with mapping, masks, LUTs and fades. Camera inputs, screen capture and NDI®."> Vídeos, imágenes y textos en varias salidas, con mapeo, máscaras, LUTs y fundidos. Entradas de cámara, captura de pantalla y NDI®.</p></div>
+          <div class="u-disp pgmview" aria-hidden="true"><span class="pgm">PGM</span></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">TC-3</span></div>
+          <div class="u-body"><h3 data-es="Timecode exacto" data-en="Exact timecode">Timecode exacto</h3><p data-es="Genera LTC, MTC y timecode por Art-Net, con timeline por capas, transiciones y reloj maestro para sincronizar todo el espectáculo al fotograma." data-en="Generates LTC, MTC and Art-Net timecode, with a layered timeline, transitions and a master clock to keep the whole show in sync to the frame."> Genera LTC, MTC y timecode por Art-Net, con timeline por capas, transiciones y reloj maestro para sincronizar todo el espectáculo al fotograma.</p></div>
+          <div class="u-disp tc" aria-hidden="true"><b class="tcv">00:00:00:00</b><small>LTC · 25 fps</small></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">MIX-4</span></div>
+          <div class="u-body"><h3 data-es="Mesas de mezclas" data-en="Mixing desks">Mesas de mezclas</h3><p data-es="Escenas, faders, mutes y ecualizaciones de Midas M32, Behringer X32 y WING, y Yamaha QL, CL, DM7 y DM5, desde un cue. Allen &amp; Heath Qu, SQ, Avantis y dLive, en pruebas." data-en="Scenes, faders, mutes and EQ on Midas M32, Behringer X32 and WING, and Yamaha QL, CL, DM7 and DM5, from a cue. Allen &amp; Heath Qu, SQ, Avantis and dLive, in testing."> Escenas, faders, mutes y ecualizaciones de Midas M32, Behringer X32 y WING, y Yamaha QL, CL, DM7 y DM5, desde un cue. Allen &amp; Heath Qu, SQ, Avantis y dLive, en pruebas.</p></div>
+          <div class="u-disp faders" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">CTL-5</span></div>
+          <div class="u-body"><h3 data-es="Botonera y controladores" data-en="Button board and controllers">Botonera y controladores</h3><p data-es="Botonera en pantalla, Stream Deck, Loupedeck, MIDI, OSC y los botones de la mesa. Teclas propias, colores e iconos para cada cue, y órdenes para todo: PLAY, timeline, reloj o pantalla del ponente." data-en="On-screen button board, Stream Deck, Loupedeck, MIDI, OSC and the desk's own buttons. Your own keys, colours and icons for every cue, and orders for everything: PLAY, the timeline, the speaker's clock or screen."> Botonera en pantalla, Stream Deck, Loupedeck, MIDI, OSC y los botones de la mesa. Teclas propias, colores e iconos para cada cue, y órdenes para todo: PLAY, timeline, reloj o pantalla del ponente.</p></div>
+          <div class="u-disp pads" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">REM-6</span></div>
+          <div class="u-body"><h3 data-es="Mando desde el móvil o la tablet" data-en="Remote from your phone or tablet">Mando desde el móvil o la tablet</h3><p data-es="Escanea un código QR y dispara, para o pausa desde el escenario, con el mismo show que ves en el ordenador. Se abre en el navegador, en la misma red: no hay que instalar ninguna app, así que no queda nada en el móvil o la tablet gastando memoria, batería ni procesador en segundo plano. Compatible con Spotify y Apple Music (según las condiciones de cada servicio)." data-en="Scan a QR code and fire, stop or pause from the stage, with the same show you see on the computer. It opens in the browser on the same network: there is no app to install, so nothing stays on your phone or tablet using memory, battery or processor in the background. Works with Spotify and Apple Music (subject to each service's terms)."> Escanea un código QR y dispara, para o pausa desde el escenario, con el mismo show que ves en el ordenador. Se abre en el navegador, en la misma red: no hay que instalar ninguna app, así que no queda nada en el móvil o la tablet gastando memoria, batería ni procesador en segundo plano. Compatible con Spotify y Apple Music (según las condiciones de cada servicio).</p></div>
+          <div class="u-disp remote" aria-hidden="true"><span class="ph"><i></i><i></i><i></i></span><small data-es="SIN APP · NAVEGADOR" data-en="NO APP · BROWSER">SIN APP · NAVEGADOR</small></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">SYS-7</span></div>
+          <div class="u-body"><h3 data-es="Rendimiento bajo control" data-en="Performance under control">Rendimiento bajo control</h3><p data-es="ITRIQ se vigila a sí mismo para sacar todo del Mac sin ahogarlo: medidor de procesador con cada núcleo, el motor en reposo cuando no suena nada, el trabajo pesado lejos de la interfaz y los plugins de otros fabricantes en su propio proceso, para que uno que falle no tumbe el show. Si la carga se dispara o la ventana deja de responder, queda anotado en el registro." data-en="ITRIQ keeps an eye on itself to get the most out of the Mac without choking it: a processor meter with every core, the engine resting when nothing plays, heavy work kept away from the interface, and other makers' plugins in their own process, so one that fails can't take the show down. If the load spikes or the window stops answering, it goes in the log."> ITRIQ se vigila a sí mismo para sacar todo del Mac sin ahogarlo: medidor de procesador con cada núcleo, el motor en reposo cuando no suena nada, el trabajo pesado lejos de la interfaz y los plugins de otros fabricantes en su propio proceso, para que uno que falle no tumbe el show. Si la carga se dispara o la ventana deja de responder, queda anotado en el registro.</p></div>
+          <div class="u-disp cpu" aria-hidden="true"><span class="cpu-tag">MAC · ITRIQ</span><span class="cpu-lim"><em data-es="LÍMITE" data-en="LIMIT">LÍMITE</em></span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">NET-8</span></div>
+          <div class="u-body"><h3 data-es="Principal y reserva" data-en="Main and backup">Principal y reserva</h3><p data-es="Un segundo ordenador sigue al principal por la red: cada PLAY, parada, pausa y salto. Si el principal se cae, la reserva lo detecta y toma el mando sin que el público lo note." data-en="A second computer follows the main one over the network: every PLAY, stop, pause and jump. If the main one goes down, the backup notices and takes over without the audience noticing.">Un segundo ordenador sigue al principal por la red: cada PLAY, parada, pausa y salto. Si el principal se cae, la reserva lo detecta y toma el mando sin que el público lo note.</p></div>
+          <div class="u-disp tc" aria-hidden="true"><b class="tcw">MAIN ⇄ BACKUP</b><small data-es="RED · REDUNDANCIA" data-en="NETWORK · REDUNDANCY">RED · REDUNDANCIA</small></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+        <article class="unit" role="listitem">
+          <span class="ear l" aria-hidden="true"></span>
+          <div class="u-id"><span class="u-led" aria-hidden="true"></span><span class="u-model">IMP-9</span></div>
+          <div class="u-body"><h3 data-es="Trae tu show de QLab" data-en="Bring your QLab show">Trae tu show de QLab</h3><p data-es="Con el workspace abierto en QLab, ITRIQ lee sus cues a través de la API OSC oficial de QLab y los pasa a una lista. Sin volver a programar el show desde cero." data-en="With the workspace open in QLab, ITRIQ reads its cues through QLab's official OSC API and turns them into a list. No programming the show again from scratch.">Con el workspace abierto en QLab, ITRIQ lee sus cues a través de la API OSC oficial de QLab y los pasa a una lista. Sin volver a programar el show desde cero.</p></div>
+          <div class="u-disp tc" aria-hidden="true"><b class="tcw">QLAB → ITRIQ</b><small data-es="IMPORTAR · OSC" data-en="IMPORT · OSC">IMPORTAR · OSC</small></div>
+          <span class="ear r" aria-hidden="true"></span>
+        </article>
+      </div>
+    </section>
+
+    <section id="dentro" class="section gallery" data-cue="Por dentro">
+      <p class="eyebrow green" data-es="POR DENTRO" data-en="INSIDE">POR DENTRO</p>
+      <h2 data-es="Herramientas de estudio, para el directo" data-en="Studio tools, built for live">Herramientas de estudio, para el directo</h2>
+      <p class="section-lead" data-es="Cada cue tiene su propio editor: onda con fundidos y envolvente, marcadores, ecualizador de 8 bandas con EQ dinámico, puerta, compresor, compresor multibanda, plugins y panorámica en 3D. Y lo que ves es exactamente lo que suena: la onda de cada sección se calcula con el audio real, por el mismo procesado que sale por los altavoces."
+         data-en="Every cue has its own editor: waveform with fades and envelope, markers, an 8-band EQ with dynamic EQ, gate, compressor, multiband compressor, plugins and 3D panning. And what you see is exactly what you hear: each section's waveform is worked out from the real audio, through the same processing that reaches the speakers.">
+        Cada cue tiene su propio editor: onda con fundidos y envolvente, marcadores, ecualizador de 8 bandas con EQ dinámico, puerta, compresor, compresor multibanda, plugins y panorámica en 3D. Y lo que ves es exactamente lo que suena: la onda de cada sección se calcula con el audio real, por el mismo procesado que sale por los altavoces.</p>
+      <div class="gal-tabs" role="tablist" aria-label="ITRIQ">
+        <button role="tab" aria-selected="true" data-shot="0" data-es="Onda y marcadores" data-en="Wave and markers">Onda y marcadores</button>
+        <button role="tab" aria-selected="false" data-shot="1" data-es="Compresor" data-en="Compressor">Compresor</button>
+        <button role="tab" aria-selected="false" data-shot="2" data-es="Multibanda" data-en="Multiband">Multibanda</button>
+        <button role="tab" aria-selected="false" data-shot="3" data-es="Puerta" data-en="Gate">Puerta</button>
+        <button role="tab" aria-selected="false" data-shot="4" data-es="Ecualizador" data-en="EQ">Ecualizador</button>
+        <button role="tab" aria-selected="false" data-shot="5" data-es="Panorámica" data-en="Panning">Panorámica</button>
+      </div>
+      <div class="gal-view frame">
+        <figure class="on"><img src="/img/dentro-marcadores.jpg?v=79" data-src-en="/img/dentro-marcadores-en.jpg" data-alt-en="ITRIQ's audio editor: colour waveform with markers, fades and processing" alt="Editor de audio de ITRIQ: onda en color con marcadores, fundidos y procesado" width="2000" height="1355" loading="lazy">
+          <figcaption data-es="La onda en color por frecuencias, con marcadores para saltar a cada parte y los fundidos de entrada y salida con su curva. Arrastra en la onda para seleccionar, subir o bajar una zona, o dibuja la envolvente." data-en="The waveform coloured by frequency, with markers to jump to each part and the fade in and out with their curves. Drag on the wave to select, raise or lower a stretch, or draw the envelope.">La onda en color por frecuencias, con marcadores para saltar a cada parte y los fundidos de entrada y salida con su curva. Arrastra en la onda para seleccionar, subir o bajar una zona, o dibuja la envolvente.</figcaption></figure>
+        <figure><img src="/img/dentro-compresor.jpg?v=79" data-src-en="/img/dentro-compresor-en.jpg" data-alt-en="ITRIQ's compressor: the waveform going in and coming out, the reduction in red and the selection box with its milliseconds" alt="Compresor de ITRIQ: la onda que entra y la que sale, la reducción en rojo y la ventanita de la selección con sus milisegundos" width="2000" height="1355" loading="lazy">
+          <figcaption data-es="El compresor, calculado con el audio real: detrás lo que entra, delante lo que sale y arriba, en rojo, lo que quita en cada instante. Selecciona un trozo y te dice cuánto dura, sus picos y su reducción. «Igualar» deja el mismo nivel para comparar solo el procesado." data-en="The compressor, worked out from the real audio: what goes in behind, what comes out in front and, in red on top, what it takes off at every instant. Select a stretch and it tells you how long it lasts, its peaks and its reduction. «Match» levels both so you compare only the processing.">El compresor, calculado con el audio real: detrás lo que entra, delante lo que sale y arriba, en rojo, lo que quita en cada instante. Selecciona un trozo y te dice cuánto dura, sus picos y su reducción. «Igualar» deja el mismo nivel para comparar solo el procesado.</figcaption></figure>
+        <figure><img src="/img/dentro-multibanda.jpg?v=79" data-src-en="/img/dentro-multibanda-en.jpg" data-alt-en="ITRIQ's multiband compressor with six bands, their crossovers and what each one takes off" alt="Compresor multibanda de ITRIQ con seis bandas, sus cruces y lo que quita cada una" width="2000" height="1355" loading="lazy">
+          <figcaption data-es="Compresor multibanda de 4 a 6 bandas, con cruces Linkwitz‑Riley que vuelven a sumar exacto: arrastra cruces y umbrales sobre el espectro y mira cuánto trabaja cada banda en la onda." data-en="A 4 to 6-band multiband compressor with Linkwitz‑Riley crossovers that add back up exactly: drag crossovers and thresholds over the spectrum and see how hard each band works on the waveform.">Compresor multibanda de 4 a 6 bandas, con cruces Linkwitz‑Riley que vuelven a sumar exacto: arrastra cruces y umbrales sobre el espectro y mira cuánto trabaja cada banda en la onda.</figcaption></figure>
+        <figure><img src="/img/dentro-puerta.jpg?v=79" data-src-en="/img/dentro-puerta-en.jpg" data-alt-en="ITRIQ's noise gate: what it lowers, in blue, under the voice" alt="Puerta de ruido de ITRIQ: lo que baja, en azul, debajo de la voz" width="2000" height="1355" loading="lazy">
+          <figcaption data-es="Puerta y expansor con histéresis, hold y filtro de detección: en azul, lo que baja entre frase y frase. Fuera respiraciones y ruido de sala, sin tocar la voz." data-en="Gate and expander with hysteresis, hold and a detection filter: in blue, what it lowers between phrases. Breaths and room noise gone, the voice untouched.">Puerta y expansor con histéresis, hold y filtro de detección: en azul, lo que baja entre frase y frase. Fuera respiraciones y ruido de sala, sin tocar la voz.</figcaption></figure>
+        <figure><img src="/img/dentro-eq.jpg?v=79" data-src-en="/img/dentro-eq-en.jpg" data-alt-en="ITRIQ's 8-band EQ with dynamic EQ and analyser" alt="Ecualizador de 8 bandas de ITRIQ con EQ dinámico y analizador" width="2000" height="1355" loading="lazy">
+          <figcaption data-es="Ecualizador paramétrico de 8 bandas con EQ dinámico en cada una: la zona sombreada es hasta dónde puede moverse y, mientras suena, la curva brillante es la de ese instante. Filtros de corte, analizador y presets." data-en="An 8-band parametric EQ with dynamic EQ on every band: the shaded area is how far it can move and, while it plays, the bright curve is that very instant. Cut filters, analyser and presets.">Ecualizador paramétrico de 8 bandas con EQ dinámico en cada una: la zona sombreada es hasta dónde puede moverse y, mientras suena, la curva brillante es la de ese instante. Filtros de corte, analizador y presets.</figcaption></figure>
+        <figure><img src="/img/dentro-panoramica.jpg" data-src-en="/img/dentro-panoramica-en.jpg" data-alt-en="ITRIQ's panning: a path around eight speakers, with the paths drawn and the channels in order" alt="Panorámica de ITRIQ: un recorrido alrededor de ocho altavoces, con los recorridos hechos y los canales en orden" width="2000" height="1353" loading="lazy">
+          <figcaption data-es="Dibuja el recorrido y el sonido lo sigue: estéreo alrededor de la cabeza, binaural con HRTF para auriculares o hasta 32 altavoces." data-en="Draw the path and the sound follows it: stereo around the head, binaural with HRTF for headphones, or up to 32 speakers.">Dibuja el recorrido y el sonido lo sigue: estéreo alrededor de la cabeza, binaural con HRTF para auriculares o hasta 32 altavoces.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="pieles" class="section skins" data-cue="Pieles">
+      <p class="eyebrow green" data-es="TU CABINA, A TU GUSTO" data-en="YOUR BOOTH, YOUR WAY">TU CABINA, A TU GUSTO</p>
+      <h2 data-es="Tres pieles. De día o de noche." data-en="Three skins. Day or night.">Tres pieles. De día o de noche.</h2>
+      <p class="section-lead" data-es="Una piel cambia cómo se ve ITRIQ, nunca lo que hace: el show, los atajos y los colores de tus cues son los mismos. Elige la que mejor encaje con tu cabina, en claro para el ensayo de día o en oscuro para el show."
+         data-en="A skin changes how ITRIQ looks, never what it does: the show, the shortcuts and your cue colours stay the same. Pick the one that suits your booth, light for daytime rehearsals or dark for the show.">
+        Una piel cambia cómo se ve ITRIQ, nunca lo que hace: el show, los atajos y los colores de tus cues son los mismos. Elige la que mejor encaje con tu cabina, en claro para el ensayo de día o en oscuro para el show.</p>
+      <div class="skin-ctl">
+        <div class="skin-pick" role="radiogroup" aria-label="Piel">
+          <button role="radio" aria-checked="true" data-skin="studio">Studio</button>
+          <button role="radio" aria-checked="false" data-skin="focus">Focus</button>
+          <button role="radio" aria-checked="false" data-skin="rack">Rack</button>
+        </div>
+        <div class="skin-mode" role="radiogroup" aria-label="Aspecto">
+          <button role="radio" aria-checked="false" data-look="light" data-es="☀ Claro" data-en="☀ Light">☀ Claro</button>
+          <button role="radio" aria-checked="true" data-look="dark" data-es="☾ Oscuro" data-en="☾ Dark">☾ Oscuro</button>
+        </div>
+      </div>
+      <div class="skin-caps">
+        <p class="skin-cap on" data-skin="studio"><b>Studio</b> · <span data-es="La de todos los días: paneles bien definidos, filas a todo color, el inspector a la derecha y PLAY bien grande arriba." data-en="The everyday one: well-defined panels, full-colour rows, the inspector on the right and a big PLAY on top.">La de todos los días: paneles bien definidos, filas a todo color, el inspector a la derecha y PLAY bien grande arriba.</span></p>
+        <p class="skin-cap" data-skin="focus"><b>Focus</b> · <span data-es="Todo el mando en una consola lateral: EN ESPERA, lo que suena, la hora, PLAY, transporte y máster de un vistazo; la lista y el inspector, debajo y sin distracciones." data-en="All the controls in a side console: STANDBY, what's playing, the time, PLAY, transport and master at a glance; the list and the inspector below, free of distractions.">Todo el mando en una consola lateral: EN ESPERA, lo que suena, la hora, PLAY, transporte y máster de un vistazo; la lista y el inspector, debajo y sin distracciones.</span></p>
+        <p class="skin-cap" data-skin="rack"><b>Rack</b> · <span data-es="Como un rack de verdad: orejas y tornillos, teclas iluminadas, VU analógico y pantallas LCD. En claro, aluminio plateado y teclas de marfil. Con el modo vintage, arañazos, polvo y teclas que se gastan con el uso." data-en="Like a real rack: ears and screws, lit keys, an analogue VU and LCD screens. In light, silver aluminium and ivory keys. With vintage mode, scratches, dust and keys that wear with use.">Como un rack de verdad: orejas y tornillos, teclas iluminadas, VU analógico y pantallas LCD. En claro, aluminio plateado y teclas de marfil. Con el modo vintage, arañazos, polvo y teclas que se gastan con el uso.</span></p>
+      </div>
+      <div class="skin-view frame">
+        <img class="on" data-key="studio-dark" src="/img/piel-studio-oscuro.jpg" data-src-en="/img/piel-studio-oscuro-en.jpg" data-alt-en="ITRIQ with the Studio skin, dark" alt="ITRIQ con la piel Studio en oscuro" width="2000" height="1250" loading="lazy">
+        <img data-key="studio-light" src="/img/piel-studio-claro.jpg" data-src-en="/img/piel-studio-claro-en.jpg" data-alt-en="ITRIQ with the Studio skin, light" alt="ITRIQ con la piel Studio en claro" width="2000" height="1250" loading="lazy">
+        <img data-key="focus-dark" src="/img/piel-focus-oscuro.jpg" data-src-en="/img/piel-focus-oscuro-en.jpg" data-alt-en="ITRIQ with the Focus skin, dark" alt="ITRIQ con la piel Focus en oscuro" width="2000" height="1250" loading="lazy">
+        <img data-key="focus-light" src="/img/piel-focus-claro.jpg" data-src-en="/img/piel-focus-claro-en.jpg" data-alt-en="ITRIQ with the Focus skin, light" alt="ITRIQ con la piel Focus en claro" width="2000" height="1250" loading="lazy">
+        <img data-key="rack-dark" src="/img/piel-rack-oscuro.jpg" data-src-en="/img/piel-rack-oscuro-en.jpg" data-alt-en="ITRIQ with the Rack skin, dark" alt="ITRIQ con la piel Rack en oscuro" width="2000" height="1250" loading="lazy">
+        <img data-key="rack-light" src="/img/piel-rack-claro.jpg" data-src-en="/img/piel-rack-claro-en.jpg" data-alt-en="ITRIQ with the Rack skin, light: silver aluminium and ivory keys" alt="ITRIQ con la piel Rack en claro, aluminio plateado y teclas de marfil" width="2000" height="1250" loading="lazy">
+      </div>
+      <p class="fine skin-more" data-es="Los editores siguen la piel y el aspecto, también en claro. Y para la cabina a oscuras, el modo noche automático va calentando los colores a medida que avanza la noche, como Night Shift, sin tocar nunca las salidas de vídeo."
+         data-en="The editors follow the skin and appearance too, light included. And for a dark booth, automatic night mode warms the colours as the night goes on, like Night Shift, never touching the video outputs.">
+         Los editores siguen la piel y el aspecto, también en claro. Y para la cabina a oscuras, el modo noche automático va calentando los colores a medida que avanza la noche, como Night Shift, sin tocar nunca las salidas de vídeo.</p>
+      <div class="skin-duo">
+        <figure class="frame"><img src="/img/dentro-multibanda-claro.jpg" data-src-en="/img/dentro-multibanda-claro-en.jpg" data-alt-en="ITRIQ's multiband compressor, light appearance" alt="Compresor multibanda de ITRIQ en aspecto claro" width="2000" height="1355" loading="lazy"></figure>
+        <figure class="frame"><img src="/img/dentro-compresor-claro.jpg" data-src-en="/img/dentro-compresor-claro-en.jpg" data-alt-en="ITRIQ's compressor, light appearance, with the reduction in red" alt="Compresor de ITRIQ en aspecto claro, con la reducción en rojo" width="2000" height="1355" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section id="modos" class="modes" data-cue="Modos">
+      <div class="modes-head section">
+        <p class="eyebrow green" data-es="UN MODO PARA CADA SHOW" data-en="A MODE FOR EVERY SHOW">UN MODO PARA CADA SHOW</p>
+        <h2 data-es="El mismo show, seis maneras de llevarlo" data-en="One show, six ways to run it">El mismo show, seis maneras de llevarlo</h2>
+      </div>
+      <div class="modes-grid">
+        <div class="modes-sticky">
+          <div class="device">
+            <div class="device-bar"><i></i><i></i><i></i><span class="device-title">ITRIQ · <b data-mode-name>Lista</b></span></div>
+            <div class="device-body">
+              <div class="mui on" data-mode="lista">
+                <div class="m-rows">
+                  <div class="m-row"><b>1</b><span>Ambiente de sala</span><em>∞</em></div>
+                  <div class="m-row"><b>2</b><span>Bajar ambiente</span><em>00:03</em></div>
+                  <div class="m-row"><b>3</b><span>Entrada del elenco</span><em>00:12</em></div>
+                  <div class="m-row"><b>4</b><span>Timbre de inicio</span><em>00:02</em></div>
+                  <div class="m-row"><b>5</b><span>Música de entrada</span><em>00:09</em></div>
+                  <div class="m-row"><b>6</b><span>Trueno</span><em>00:04</em></div>
+                  <div class="m-row"><b>7</b><span>Fundido a negro</span><em>00:04</em></div>
+                </div>
+              </div>
+              <div class="mui" data-mode="botonera"><div class="m-pads"><i style="--c:#00EBA3"><span>Aplauso</span></i><i style="--c:#3b82f6"><span>Intro</span></i><i style="--c:#f2994a"><span>Risas</span></i><i style="--c:#a06cf0"><span>Redoble</span></i><i style="--c:#ff5a5f"><span>Error</span></i><i style="--c:#38bdf8"><span>Viento</span></i><i style="--c:#f2d24a"><span>Campana</span></i><i style="--c:#00EBA3"><span>Salida</span></i><i style="--c:#3b82f6"><span>Lluvia</span></i><i style="--c:#f472b6"><span>Fanfarria</span></i><i style="--c:#a06cf0"><span>Tensión</span></i><i style="--c:#f2994a"><span>Pasos</span></i></div></div>
+              <div class="mui" data-mode="timeline">
+                <div class="m-ruler"><span>0:00</span><span>0:05</span><span>0:10</span><span>0:15</span><span>0:20</span></div>
+                <div class="m-lane"><label>Vídeo</label><i style="left:4%;width:42%;--c:#3b82f6">Intro.mov</i><i style="left:50%;width:38%;--c:#38bdf8">Logo</i></div>
+                <div class="m-lane"><label>Audio</label><i style="left:0;width:34%;--c:#00EBA3">Ambiente</i><i style="left:36%;width:12%;--c:#f2d24a">Timbre</i><i style="left:50%;width:44%;--c:#a06cf0">Música</i></div>
+                <div class="m-lane"><label>Luces</label><i style="left:20%;width:18%;--c:#f2994a">Fade</i><i style="left:62%;width:20%;--c:#f472b6">Mesa</i></div>
+                <div class="m-playhead"></div>
+              </div>
+              <div class="mui" data-mode="cabina">
+                <div class="m-cols"><div class="m-col"><b>01</b><i style="--c:#3b82f6"></i><i style="--c:#00EBA3"></i><i style="--c:"></i></div><div class="m-col"><b>02</b><i style="--c:#38bdf8"></i><i style="--c:"></i><i style="--c:#f2994a"></i></div><div class="m-col"><b>03</b><i style="--c:#a06cf0"></i><i style="--c:#00EBA3"></i><i style="--c:#f472b6"></i></div><div class="m-col"><b>04</b><i style="--c:"></i><i style="--c:#f2d24a"></i><i style="--c:#3b82f6"></i></div><div class="m-col"><b>05</b><i style="--c:#00EBA3"></i><i style="--c:#a06cf0"></i><i style="--c:"></i></div></div>
+              </div>
+              <div class="mui" data-mode="presentacion">
+                <div class="m-slide"><div class="m-slide-in"></div></div>
+                <div class="m-thumbs"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="mui" data-mode="video">
+                <div class="m-mons"><div class="m-mon pv"><label>PREVIEW</label><div class="m-pic a"></div></div>
+                <div class="m-mon pg"><label>PROGRAMA</label><div class="m-pic b"></div></div></div>
+                <div class="m-sw"><span class="cut">CORTE</span><span class="auto">AUTO</span><div class="m-fader"><i></i></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modes-steps">
+          <div class="mode-step" data-mode="lista" data-name="Lista"><p class="eyebrow green">01 · LISTA</p>
+            <h3 data-es="La lista de cues, de toda la vida" data-en="The classic cue list">La lista de cues, de toda la vida</h3>
+            <p data-es="Cue en espera, PLAY y el siguiente. Carpetas, fundidos, esperas y continuar: el show entero en una columna que se lee de un vistazo." data-en="Standby cue, PLAY and the next one. Folders, fades, waits and auto-continue: the whole show in one column you read at a glance.">Cue en espera, PLAY y el siguiente. Carpetas, fundidos, esperas y continuar: el show entero en una columna que se lee de un vistazo.</p></div>
+          <div class="mode-step" data-mode="botonera" data-name="Botonera"><p class="eyebrow green">02 · BOTONERA</p>
+            <h3 data-es="Botones para improvisar" data-en="Pads for improvising">Botones para improvisar</h3>
+            <p data-es="Efectos, cortinillas y músicas en botones grandes con color e icono: para el humorista que alarga el chiste o el presentador que se sale del guion." data-en="Effects, stingers and music on big coloured pads: for the comedian who stretches the joke or the host who goes off script.">Efectos, cortinillas y músicas en botones grandes con color e icono: para el humorista que alarga el chiste o el presentador que se sale del guion.</p></div>
+          <div class="mode-step" data-mode="timeline" data-name="Timeline"><p class="eyebrow green">03 · TIMELINE</p>
+            <h3 data-es="Todo el show en el tiempo" data-en="The whole show in time">Todo el show en el tiempo</h3>
+            <p data-es="Capas de audio, vídeo y control con transiciones, sincronizadas con timecode LTC o MTC al fotograma. Marca con M, ajusta con ⌥ todos a la vez." data-en="Audio, video and control layers with transitions, synced to LTC or MTC to the frame. Mark with M, adjust them all at once with ⌥.">Capas de audio, vídeo y control con transiciones, sincronizadas con timecode LTC o MTC al fotograma. Marca con M, ajusta con ⌥ todos a la vez.</p></div>
+          <div class="mode-step" data-mode="cabina" data-name="Cabina"><p class="eyebrow green">04 · CABINA</p>
+            <h3 data-es="Columnas para el directo" data-en="Columns for live work">Columnas para el directo</h3>
+            <p data-es="Cada columna es un momento: vídeo, rótulo, sonido y transición a la vez. PLAY y pasa a la siguiente, como en una mesa de realización." data-en="Each column is a moment: video, title, sound and transition together. PLAY moves to the next, like a vision mixer.">Cada columna es un momento: vídeo, rótulo, sonido y transición a la vez. PLAY y pasa a la siguiente, como en una mesa de realización.</p></div>
+          <div class="mode-step" data-mode="presentacion" data-name="Presentación"><p class="eyebrow green">05 · PRESENTACIÓN</p>
+            <h3 data-es="Tu presentación, dentro del show" data-en="Your presentation, inside the show">Tu presentación, dentro del show</h3>
+            <p data-es="PowerPoint, Keynote o PDF tal cual, con sus transiciones exactas, animaciones y vídeos, el mando de siempre y una pantalla para el ponente." data-en="PowerPoint, Keynote or PDF exactly as designed, with their exact transitions, animations and videos, your usual clicker and a screen for the speaker.">PowerPoint, Keynote o PDF tal cual, con sus transiciones exactas, animaciones y vídeos, el mando de siempre y una pantalla para el ponente.</p></div>
+          <div class="mode-step" data-mode="video" data-name="Vídeo"><p class="eyebrow green">06 · VÍDEO</p>
+            <h3 data-es="VJ y realización en directo" data-en="VJ and live vision mixing">VJ y realización en directo</h3>
+            <p data-es="Composición por capas y clips como un VJ, y una mesa de realización: preview y programa, corte, auto y T-bar, cámaras, NDI® y grabación. Compatible con los mandos de vMix y Companion." data-en="A layered composition with clips, VJ style, plus a vision mixer: preview and program, cut, auto and T-bar, cameras, NDI® and recording. Works with vMix and Companion controllers.">Composición por capas y clips como un VJ, y una mesa de realización: preview y programa, corte, auto y T-bar, cámaras, NDI® y grabación. Compatible con los mandos de vMix y Companion.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="flow section" data-cue="Cómo funciona">
+      <p class="eyebrow green" data-es="CÓMO FUNCIONA" data-en="HOW IT WORKS">CÓMO FUNCIONA</p>
+      <h2 data-es="Un cerebro para todo el show" data-en="One brain for the whole show">Un cerebro para todo el show</h2>
+      <p class="section-lead" data-es="Pulsas PLAY una vez y ITRIQ habla con todo lo demás, a la vez y al fotograma." data-en="You press PLAY once and ITRIQ talks to everything else, together and to the frame.">Pulsas PLAY una vez y ITRIQ habla con todo lo demás, a la vez y al fotograma.</p>
+      <svg class="flow-svg" viewBox="0 0 1000 560" role="img" aria-label="ITRIQ conectado a audio, vídeo, mesas, controladores, timecode y ponente">
+        <defs><radialGradient id="hub" r=".6"><stop offset="0" stop-color="#00EBA3" stop-opacity=".35"/><stop offset="1" stop-color="#00EBA3" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="500" cy="280" r="150" fill="url(#hub)"/>
+        <g class="wires">
+          <path id="w1" d="M500 280 C 380 280, 300 120, 160 110"/>
+          <path id="w2" d="M500 280 C 380 280, 300 290, 140 290"/>
+          <path id="w3" d="M500 280 C 380 280, 300 460, 160 470"/>
+          <path id="w4" d="M500 280 C 620 280, 700 120, 840 110"/>
+          <path id="w5" d="M500 280 C 620 280, 700 290, 860 290"/>
+          <path id="w6" d="M500 280 C 620 280, 700 460, 840 470"/>
+        </g>
+        <g class="pulses"><circle r="4"><animateMotion dur="2.2s" repeatCount="indefinite" begin="0s"><mpath href="#w1"/></animateMotion></circle><circle r="4"><animateMotion dur="1.8s" repeatCount="indefinite" begin="0.4s"><mpath href="#w2"/></animateMotion></circle><circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.2s"><mpath href="#w3"/></animateMotion></circle><circle r="4"><animateMotion dur="2s" repeatCount="indefinite" begin="0.6s"><mpath href="#w4"/></animateMotion></circle><circle r="4"><animateMotion dur="1.7s" repeatCount="indefinite" begin="0.1s"><mpath href="#w5"/></animateMotion></circle><circle r="4"><animateMotion dur="2.3s" repeatCount="indefinite" begin="0.5s"><mpath href="#w6"/></animateMotion></circle></g>
+        <g class="hubmark" transform="translate(452 225) scale(.72)">
+          <polygon points="8.66,66.71 8.7,11.39 108.39,72.1 8.62,130.39 8.66,74.17 0.85,74.17 0.85,142 121.83,72.1 1.01,-2 1.01,66.69"/><polygon points="21.26,66.69 21.26,33.48 85.72,72.26 21.66,110.23 21.26,74.17 13.97,74.17 13.97,121.68 98.67,72.1 13.97,20.9 13.97,66.69"/><polygon points="33.41,66.71 33.57,54.52 63.04,72.26 33.4,90.08 33.4,74.17 26.44,74.17 26.68,101.85 75.83,72.1 26.68,42.5 26.44,66.86"/>
+        </g>
+        <g class="nodes">
+          <g transform="translate(160 110)"><circle r="34"/><text y="5">♪</text><text class="lbl" y="58" data-es="Audio" data-en="Audio">Audio</text></g>
+          <g transform="translate(140 290)"><circle r="34"/><text y="5">▣</text><text class="lbl" y="58" data-es="Vídeo y pantallas" data-en="Video and screens">Vídeo y pantallas</text></g>
+          <g transform="translate(160 470)"><circle r="34"/><text y="5">⎍</text><text class="lbl" y="58" data-es="Mesas de mezclas" data-en="Mixing desks">Mesas de mezclas</text></g>
+          <g transform="translate(840 110)"><circle r="34"/><text y="5">⏱</text><text class="lbl" y="58" data-es="Timecode" data-en="Timecode">Timecode</text></g>
+          <g transform="translate(860 290)"><circle r="34"/><text y="5">▤</text><text class="lbl" y="58" data-es="Controladores" data-en="Controllers">Controladores</text></g>
+          <g transform="translate(840 470)"><circle r="34"/><text y="5">◎</text><text class="lbl" y="58" data-es="Ponente" data-en="Speaker">Ponente</text></g>
+        </g>
+      </svg>
+    </section>
+
+    <section id="programas" class="section band" data-cue="Programas">
+      <div class="split2">
+        <div class="split2-text">
+      <p class="eyebrow green" data-es="PROGRAMAS" data-en="PROGRAMS">PROGRAMAS</p>
+      <h2 data-es="Resolume, vMix, Teams y Zoom, al mismo PLAY" data-en="Resolume, vMix, Teams and Zoom, on the same PLAY">Resolume, vMix, Teams y Zoom, al mismo PLAY</h2>
+      <p class="section-lead" data-es="El panel Programas reúne los programas que ya usas en el show, con su estado en vivo. Arrastra un clip, una columna o una entrada a la lista o al timeline y se convierte en un cue."
+         data-en="The Programs panel brings together the programs you already use in the show, with their live state. Drag a clip, a column or an input onto the list or the timeline and it becomes a cue.">
+         El panel Programas reúne los programas que ya usas en el show, con su estado en vivo. Arrastra un clip, una columna o una entrada a la lista o al timeline y se convierte en un cue.</p>
+        </div>
+        <div class="split2-media">
+          <figure class="frame"><img src="/img/app-programas-resolume.jpg" data-src-en="/img/app-programas-resolume-en.jpg" alt="Panel Programas de ITRIQ con Resolume: clips, columnas y las pantallas por NDI" data-alt-en="ITRIQ's Programs panel with Resolume: clips, columns and the screens over NDI" width="2000" height="1250" loading="lazy"></figure>
+          <figure class="frame"><img src="/img/app-programas-teams.jpg" data-src-en="/img/app-programas-teams-en.jpg" alt="Panel Programas de ITRIQ con Microsoft Teams: la reunión en una salida y los participantes por NDI" data-alt-en="ITRIQ's Programs panel with Microsoft Teams: the meeting on an output and the participants over NDI" width="2000" height="1250" loading="lazy"></figure>
+        </div>
+      </div>
+      <ul class="tools">
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M7 20h10M9 8l5 2.5L9 13z"/></svg><b>Resolume</b><span data-es="Clips y columnas desde un cue, y «el ojo»: fundidos del máster de la composición. Los clips siguen el timeline de ITRIQ en pausas, saltos y arrastres, y cada pantalla de Resolume se ve por NDI®." data-en="Clips and columns from a cue, and «the eye»: fades on the composition master. Clips follow the ITRIQ timeline through pauses, jumps and drags, and every Resolume screen shows up over NDI®.">Clips y columnas desde un cue, y «el ojo»: fundidos del máster de la composición. Los clips siguen el timeline de ITRIQ en pausas, saltos y arrastres, y cada pantalla de Resolume se ve por NDI®.</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="9" height="7" rx="1"/><rect x="13" y="5" width="9" height="7" rx="1"/><path d="M12 15v5M8 17h8"/></svg><b>vMix</b><span data-es="Entradas, corte, fundido, transiciones y overlays desde un cue o desde el panel, con el preview y el programa de vMix a la vista por NDI®." data-en="Inputs, cut, fade, transitions and overlays from a cue or from the panel, with vMix's preview and program in view over NDI®.">Entradas, corte, fundido, transiciones y overlays desde un cue o desde el panel, con el preview y el programa de vMix a la vista por NDI®.</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.2"/><path d="M3 19c0-3.3 2.7-5 6-5s6 1.7 6 5M15 14.5c3 0 6 1.3 6 4.5"/></svg><b>Microsoft Teams</b><span data-es="La reunión en la pantalla de la sala con un clic, siguiendo a la ventana de la reunión. Los participantes y el ponente activo llegan por NDI®: muéstralos u ocúltalos." data-en="The meeting on the room's screen with one click, following the meeting window. Participants and the active speaker arrive over NDI®: show or hide them.">La reunión en la pantalla de la sala con un clic, siguiendo a la ventana de la reunión. Los participantes y el ponente activo llegan por NDI®: muéstralos u ocúltalos.</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="1.5"/><path d="M16 10l6-3v10l-6-3z"/></svg><b>Zoom</b><span data-es="Igual que con Teams: la reunión de Zoom en la pantalla que elijas con un clic, y los participantes por NDI® para mostrarlos u ocultarlos." data-en="Just like Teams: the Zoom meeting on the screen you choose with one click, and participants over NDI® to show or hide.">Igual que con Teams: la reunión de Zoom en la pantalla que elijas con un clic, y los participantes por NDI® para mostrarlos u ocultarlos.</span></li>
+      </ul>
+      <p class="fine" data-es="Las vistas por NDI® (pantallas de Resolume, preview y programa de vMix, participantes de Teams y Zoom) funcionan en Mac y en Windows con NDI Tools instalado (gratis, de la web de NDI)."
+         data-en="The NDI® views (Resolume screens, vMix preview and program, Teams and Zoom participants) work on Mac and Windows with NDI Tools installed (free, from the NDI website).">
+         Las vistas por NDI® (pantallas de Resolume, preview y programa de vMix, participantes de Teams y Zoom) funcionan en Mac y en Windows con NDI Tools instalado (gratis, de la web de NDI).</p>
+    </section>
+
+    <section id="presentaciones" class="section pres" data-cue="Presentaciones">
+      <div class="pres-head">
+        <p class="eyebrow green" data-es="PARA EL PONENTE" data-en="FOR THE SPEAKER">PARA EL PONENTE</p>
+        <h2 data-es="Tú pon las ideas. Del resto nos encargamos nosotros." data-en="You bring the ideas. We take care of the rest.">Tú pon las ideas. Del resto nos encargamos nosotros.</h2>
+        <p class="section-lead" data-es="(O tu equipo técnico, con ITRIQ.) Tu PowerPoint, Keynote o PDF tal cual, con sus transiciones exactas, y una pantalla solo para ti: la diapositiva, la siguiente, tus notas, el reloj del acto y los avisos de la cabina." data-en="(Or your tech crew, with ITRIQ.) Your PowerPoint, Keynote or PDF exactly as designed, with its exact transitions, and a screen just for you: the slide, the next one, your notes, the act clock and messages from the booth.">(O tu equipo técnico, con ITRIQ.) Tu PowerPoint, Keynote o PDF tal cual, con sus transiciones exactas, y una pantalla solo para ti: la diapositiva, la siguiente, tus notas, el reloj del acto y los avisos de la cabina.</p>
+      </div>
+      <div class="pres-stage">
+        <div class="projector">
+          <span class="tag" data-es="LO QUE VE EL PÚBLICO" data-en="WHAT THE AUDIENCE SEES">LO QUE VE EL PÚBLICO</span>
+          <div class="deck">
+            <div class="sl s1 on"><small>CONGRESO DE INNOVACIÓN 2026</small><h4>El futuro del directo</h4><p>Ana Martín · Directora técnica</p></div>
+            <div class="sl s2"><h5>Tres ideas</h5><ol><li>Menos cables, más show</li><li>Un PLAY para todo</li><li>El ponente, en el centro</li></ol></div>
+            <div class="sl s3"><h5>Público conectado</h5><div class="bars"><i style="--h:35%"></i><i style="--h:52%"></i><i style="--h:68%"></i><i style="--h:91%"></i></div><p>2023 · 2024 · 2025 · 2026</p></div>
+            <div class="sl s4"><h4>¡Gracias!</h4><p>@anamartin · preguntas</p></div>
+          </div>
+        </div>
+        <div class="speaker">
+          <span class="tag green" data-es="LO QUE VES TÚ" data-en="WHAT YOU SEE">LO QUE VES TÚ</span>
+          <div class="sp-top"><b class="sp-count">Diapositiva 1 de 4</b><span class="sp-clock">⏱ <em>05:12</em> / 45:00</span></div>
+          <div class="sp-body">
+            <div class="sp-now"><small>EN PANTALLA</small><div class="sp-mini"></div></div>
+            <div class="sp-side"><small class="g">SIGUIENTE</small><div class="sp-next"></div>
+              <div class="sp-notes"><small>NOTAS</small><p class="sp-note">Saluda y presenta el tema. Respira.</p></div></div>
+          </div>
+          <div class="sp-msg" data-es="Quedan 5 minutos" data-en="5 minutes left">Quedan 5 minutos</div>
+        </div>
+      </div>
+      <ul class="tools">
+        <li><b data-es="Reloj del acto" data-en="Act clock">Reloj del acto</b><span data-es="Cuenta atrás que avisa en naranja a 15 min, naranja-rojo a 5 y rojo al acabar." data-en="Countdown warning orange at 15 min, orange-red at 5 and red at the end.">Cuenta atrás que avisa en naranja a 15 min, naranja-rojo a 5 y rojo al acabar.</span></li>
+        <li><b data-es="Mensajes de la cabina" data-en="Messages from the booth">Mensajes de la cabina</b><span data-es="«Quedan 5 minutos», «Más despacio», «Pregunta del público»… o lo que escribas." data-en="“5 minutes left”, “Slow down”, “Question from the audience”… or anything you type.">«Quedan 5 minutos», «Más despacio», «Pregunta del público»… o lo que escribas.</span></li>
+        <li><b data-es="Notas en grande" data-en="Big notes">Notas en grande</b><span data-es="Tus notas a buen tamaño, con la siguiente diapositiva siempre a la vista." data-en="Your notes at a good size, with the next slide always in view.">Tus notas a buen tamaño, con la siguiente diapositiva siempre a la vista.</span></li>
+        <li><b data-es="Tu mando de siempre" data-en="Your usual clicker">Tu mando de siempre</b><span data-es="El presentador inalámbrico pasa las diapositivas, y la cabina puede hacerlo por ti." data-en="Your wireless presenter moves the slides, and the booth can do it for you.">El presentador inalámbrico pasa las diapositivas, y la cabina puede hacerlo por ti.</span></li>
+        <li><b data-es="Diseños de pantalla" data-en="Screen layouts">Diseños de pantalla</b><span data-es="Coloca y cambia de tamaño cada pieza de la pantalla del ponente, o parte de una plantilla: Clásica, Reloj grande, Notas grandes o Escenario." data-en="Place and resize every piece of the speaker screen, or start from a template: Classic, Big clock, Big notes or Stage.">Coloca y cambia de tamaño cada pieza de la pantalla del ponente, o parte de una plantilla: Clásica, Reloj grande, Notas grandes o Escenario.</span></li>
+        <li><b data-es="Desde el Stream Deck" data-en="From the Stream Deck">Desde el Stream Deck</b><span data-es="Arranca, para o pon a cero el reloj, manda o borra avisos y oscurece la pantalla del ponente desde el Stream Deck, el Loupedeck, MIDI, OSC o el móvil." data-en="Start, stop or reset the clock, send or clear messages and black out the speaker screen from the Stream Deck, the Loupedeck, MIDI, OSC or your phone.">Arranca, para o pon a cero el reloj, manda o borra avisos y oscurece la pantalla del ponente desde el Stream Deck, el Loupedeck, MIDI, OSC o el móvil.</span></li>
+        <li><b data-es="Transiciones exactas" data-en="Exact transitions">Transiciones exactas</b><span data-es="PowerPoint, Keynote o PDF: cada transición como la diseñaste, sin perder ninguna por el camino." data-en="PowerPoint, Keynote or PDF: every transition as you designed it, none lost on the way.">PowerPoint, Keynote o PDF: cada transición como la diseñaste, sin perder ninguna por el camino.</span></li>
+        <li><b data-es="Animaciones y vídeos" data-en="Animations and videos">Animaciones y vídeos</b><span data-es="Las animaciones de cada objeto, clic a clic, y los vídeos de YouTube o Vimeo de tu PowerPoint se reproducen en su sitio." data-en="Each object's animations, click by click, and the YouTube or Vimeo videos in your PowerPoint play in place.">Las animaciones de cada objeto, clic a clic, y los vídeos de YouTube o Vimeo de tu PowerPoint se reproducen en su sitio.</span></li>
+      </ul>
+    </section>
+
+    <section id="mesas" class="section band" data-cue="Mesas">
+      <h2 data-es="Habla con tu mesa" data-en="Talks to your desk">Habla con tu mesa</h2>
+      <p class="section-lead" data-es="Por red, sin configuraciones raras: elige el modelo, escribe la IP y lanza escenas, fundidos de faders, mutes y ecualizaciones desde la lista de cues. Con la Vista Mesa ves la M32, la X32 y la WING en directo, con sus nombres y colores, y las mueves cuando tú lo decides."
+         data-en="Over the network, no odd setup: pick the model, type the IP and fire scenes, fader fades, mutes and EQs from the cue list. With the Desk view you see the M32, the X32 and the WING live, with their own names and colours, and move them only when you decide to.">
+         Por red, sin configuraciones raras: elige el modelo, escribe la IP y lanza escenas, fundidos de faders, mutes y ecualizaciones desde la lista de cues. Con la Vista Mesa ves la M32, la X32 y la WING en directo, con sus nombres y colores, y las mueves cuando tú lo decides.</p>
+      <div class="desks">
+        <figure><img src="/img/mesas/m32.png" alt="Midas M32" loading="lazy"><figcaption>Midas M32</figcaption></figure>
+        <figure><img src="/img/mesas/x32.png" alt="Behringer X32" loading="lazy"><figcaption>Behringer X32</figcaption></figure>
+        <figure><img src="/img/mesas/wing.png" alt="Behringer WING" loading="lazy"><figcaption>Behringer WING</figcaption></figure>
+        <figure><img src="/img/mesas/yamahaQL.png" alt="Yamaha QL" loading="lazy"><figcaption>Yamaha QL</figcaption></figure>
+        <figure><img src="/img/mesas/yamahaCL.png" alt="Yamaha CL" loading="lazy"><figcaption>Yamaha CL</figcaption></figure>
+        <figure><img src="/img/mesas/yamahaDM7.png" alt="Yamaha DM7" loading="lazy"><figcaption>Yamaha DM7</figcaption></figure>
+        <figure><img src="/img/mesas/yamahaDM5.png" alt="Yamaha DM5" loading="lazy"><figcaption>Yamaha DM5</figcaption></figure>
+        <figure class="desk-soon"><div class="ds-name"><small>Allen &amp; Heath</small><b>Qu</b></div><figcaption data-es="Allen &amp; Heath Qu · en pruebas" data-en="Allen &amp; Heath Qu · in testing">Allen &amp; Heath Qu · en pruebas</figcaption></figure>
+        <figure class="desk-soon"><div class="ds-name"><small>Allen &amp; Heath</small><b>SQ</b></div><figcaption data-es="Allen &amp; Heath SQ · en pruebas" data-en="Allen &amp; Heath SQ · in testing">Allen &amp; Heath SQ · en pruebas</figcaption></figure>
+        <figure class="desk-soon"><div class="ds-name"><small>Allen &amp; Heath</small><b>Avantis</b></div><figcaption data-es="Allen &amp; Heath Avantis · en pruebas" data-en="Allen &amp; Heath Avantis · in testing">Allen &amp; Heath Avantis · en pruebas</figcaption></figure>
+        <figure class="desk-soon"><div class="ds-name"><small>Allen &amp; Heath</small><b>dLive</b></div><figcaption data-es="Allen &amp; Heath dLive · en pruebas" data-en="Allen &amp; Heath dLive · in testing">Allen &amp; Heath dLive · en pruebas</figcaption></figure>
+      </div>
+      <ul class="tools">
+        <li><b data-es="SOLO LECTURA o EDITAR" data-en="READ ONLY or EDIT">SOLO LECTURA o EDITAR</b><span data-es="Con la Vista Mesa en SOLO LECTURA miras sin miedo a tocar nada; pasa a EDITAR para mover faders, mutes, panoramas y ecualizaciones." data-en="With the Desk view in READ ONLY you look without any risk of touching anything; switch to EDIT to move faders, mutes, pans and EQ.">Con la Vista Mesa en SOLO LECTURA miras sin miedo a tocar nada; pasa a EDITAR para mover faders, mutes, panoramas y ecualizaciones.</span></li>
+        <li><b data-es="Parámetros de la WING" data-en="WING parameters">Parámetros de la WING</b><span data-es="Cualquier parámetro de la WING desde un cue, elegido de su catálogo completo, y su ecualizador de 6 u 8 bandas en una ventana." data-en="Any WING parameter from a cue, picked from its full catalogue, and its 6 or 8-band EQ in a window of its own.">Cualquier parámetro de la WING desde un cue, elegido de su catálogo completo, y su ecualizador de 6 u 8 bandas en una ventana.</span></li>
+        <li><b data-es="Capturar la mesa" data-en="Capture the desk">Capturar la mesa</b><span data-es="«Capturar todo» guarda en un cue cada canal tal como está ahora: fader, mute y panorama." data-en="«Capture all» stores every channel in a cue exactly as it is now: fader, mute and pan.">«Capturar todo» guarda en un cue cada canal tal como está ahora: fader, mute y panorama.</span></li>
+        <li><b data-es="Los botones de la mesa" data-en="The desk's buttons">Los botones de la mesa</b><span data-es="Los botones asignables de la X32, la M32 y la WING mandan PLAY, Detener, Anterior, Siguiente, Pausa, Seguir y Pánico." data-en="The assignable buttons on the X32, M32 and WING send PLAY, Stop, Previous, Next, Pause, Resume and Panic.">Los botones asignables de la X32, la M32 y la WING mandan PLAY, Detener, Anterior, Siguiente, Pausa, Seguir y Pánico.</span></li>
+      </ul>
+      <figure class="frame desk-shot"><img src="/img/app-vista-mesa.jpg" data-src-en="/img/app-vista-mesa-en.jpg" alt="Vista Mesa de ITRIQ: los canales de una Behringer WING con sus nombres y colores, y el candado de SOLO LECTURA" data-alt-en="ITRIQ's Desk view: the channels of a Behringer WING with their names and colours, and the READ ONLY lock" width="2000" height="1250" loading="lazy"></figure>
+      <p class="fine" data-es="Ilustraciones propias de ITRIQ. Las mesas de Allen &amp; Heath están en pruebas en la BETA. Las marcas pertenecen a sus fabricantes; ITRIQ no está afiliado a ellos."
+         data-en="ITRIQ's own illustrations. Allen &amp; Heath desks are in testing in the BETA. Trademarks belong to their owners; ITRIQ is not affiliated with them.">
+         Ilustraciones propias de ITRIQ. Las mesas de Allen &amp; Heath están en pruebas en la BETA. Las marcas pertenecen a sus fabricantes; ITRIQ no está afiliado a ellos.</p>
+    </section>
+
+    <section id="pruebalo" class="section demo" data-cue="Pruébalo">
+      <h2 data-es="Dispara tu primer show" data-en="Fire your first show">Dispara tu primer show</h2>
+      <p class="section-lead" data-es="Esto es ITRIQ en pequeño: una lista de cues y un escenario. Pulsa PLAY (o la barra espaciadora) y cada cue hace su parte."
+         data-en="This is ITRIQ in miniature: a cue list and a stage. Press PLAY (or the space bar) and each cue does its part.">Esto es ITRIQ en pequeño: una lista de cues y un escenario. Pulsa PLAY (o la barra espaciadora) y cada cue hace su parte.</p>
+      <div class="demo-wrap">
+        <ol class="demo-list" aria-label="Cues"></ol>
+        <div class="demo-stage" aria-hidden="true">
+          <div class="rig"><i class="spot"></i><i class="spot"></i><i class="spot"></i><i class="spot"></i></div>
+          <div class="beams"><i></i><i></i><i></i><i></i></div>
+          <div class="screen"><div class="video"></div><div class="title"><img src="/img/wordmark.svg?v=2" alt=""><span>PROFESSIONAL SHOW CONTROL</span></div></div>
+          <div class="curtain l"></div><div class="curtain r"></div>
+          <div class="floor"></div>
+          <canvas class="confetti"></canvas>
+          <div class="blackout"></div>
+        </div>
+      </div>
+      <div class="demo-controls">
+        <button class="demo-play" type="button"><img src="/img/play.png" alt="PLAY"><span class="k" data-es="ESPACIO" data-en="SPACE">ESPACIO</span></button>
+        <button class="btn ghost demo-reset" type="button" data-es="Volver al principio" data-en="Back to the start">Volver al principio</button>
+      </div>
+    </section>
+
+    <section id="windows" class="section band" data-cue="Windows">
+      <div class="split2 rev">
+        <div class="split2-text">
+          <p class="eyebrow green"><span data-es="TAMBIÉN PARA WINDOWS" data-en="ALSO FOR WINDOWS">TAMBIÉN PARA WINDOWS</span> <b class="beta-tag">BETA</b></p>
+          <h2 data-es="La misma app, en tu PC" data-en="The same app, on your PC">La misma app, en tu PC</h2>
+          <p class="section-lead" data-es="Windows 10 y 11, con la misma interfaz: lista de cues, editor de audio, timeline con transiciones, botonera, timecode LTC, MTC y Art-Net, mando desde el móvil con QR, Spotify, mesas de mezclas con la Vista Mesa, Resolume, vMix, Teams y Zoom."
+             data-en="Windows 10 and 11, with the same interface: cue list, audio editor, timeline with transitions, pad board, LTC, MTC and Art-Net timecode, phone remote with QR, Spotify, mixing desks with the Desk view, Resolume, vMix, Teams and Zoom.">Windows 10 y 11, con la misma interfaz: lista de cues, editor de audio, timeline con transiciones, botonera, timecode LTC, MTC y Art-Net, mando desde el móvil con QR, Spotify, mesas de mezclas con la Vista Mesa, Resolume, vMix, Teams y Zoom.</p>
+          <ul class="ticks2">
+            <li><span data-es="El mismo show abre en Mac y en Windows" data-en="The same show opens on Mac and Windows">El mismo show abre en Mac y en Windows</span></li>
+            <li><span data-es="El mismo código de licencia, en un ordenador a la vez" data-en="The same licence code, on one computer at a time">El mismo código de licencia, en un ordenador a la vez</span></li>
+            <li><span data-es="«Pasar a este ordenador» mueve la licencia de uno a otro" data-en="«Move to this computer» moves the licence from one to the other">«Pasar a este ordenador» mueve la licencia de uno a otro</span></li>
+          </ul>
+        </div>
+        <div class="split2-media">
+          <figure class="frame"><img src="/img/app-windows.jpg" data-src-en="/img/app-windows-en.jpg" alt="ITRIQ para Windows: la lista de cues con la misma interfaz que en el Mac" data-alt-en="ITRIQ for Windows: the cue list with the same interface as on the Mac" width="2000" height="1250" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="descargar" class="section download" data-cue="BETA">
+      <img src="/img/icon-512.png" alt="" width="120" height="120" class="dl-icon">
+      <h2 data-es="Prueba la BETA 7 días gratis" data-en="Try the BETA free for 7 days">Prueba la BETA 7 días gratis</h2>
+      <p class="section-lead" data-es="Completa, sin pagar nada. Después, tu licencia: el mismo código para Mac y para Windows."
+         data-en="The full app, free. Then your licence: the same code for Mac and Windows.">Completa, sin pagar nada. Después, tu licencia: el mismo código para Mac y para Windows.</p>
+      <ol class="steps">
+        <li><span class="st-n">01</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><b data-es="Descarga" data-en="Download">Descarga</b><span data-es="Para Mac o para Windows, aquí mismo." data-en="For Mac or Windows, right here.">Para Mac o para Windows, aquí mismo.</span></li>
+        <li><span class="st-n">02</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b data-es="7 días completa" data-en="7 days, full app">7 días completa</b><span data-es="Todas las funciones, sin pagar nada." data-en="Every feature, without paying anything.">Todas las funciones, sin pagar nada.</span></li>
+        <li><span class="st-n">03</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg><b data-es="Tu licencia" data-en="Your licence">Tu licencia</b><span data-es="Un código para Mac y Windows, en un ordenador a la vez." data-en="One code for Mac and Windows, on one computer at a time.">Un código para Mac y Windows, en un ordenador a la vez.</span></li>
+      </ol>
+      <div class="dl-cards">
+        <article class="dl-card" data-os="mac">
+          <div class="dl-head"><svg class="dl-glyph" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="28" rx="3"/><path d="M4 14h40"/><circle cx="9" cy="11" r="1.1"/><circle cx="13" cy="11" r="1.1"/><circle cx="17" cy="11" r="1.1"/><path d="M18 42h12M24 36v6"/></svg><div><h3>macOS</h3><p class="dl-ver">BETA 1 · build 107</p></div><span class="dl-badge" data-es="TU SISTEMA" data-en="YOUR SYSTEM">TU SISTEMA</span></div>
+          <ul class="dl-reqs">
+            <li data-es="macOS 14 Sonoma o posterior" data-en="macOS 14 Sonoma or later">macOS 14 Sonoma o posterior</li>
+            <li data-es="Apple Silicon o Intel" data-en="Apple Silicon or Intel">Apple Silicon o Intel</li>
+            <li data-es="Firmada y notarizada por Apple" data-en="Signed and notarized by Apple">Firmada y notarizada por Apple</li>
+          </ul>
+          <a class="btn dl-btn ghost" href="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-latest.dmg" download><span data-es="Descargar para Mac" data-en="Download for Mac" data-mine-es="Descargar para tu Mac" data-mine-en="Download for your Mac">Descargar para Mac</span></a>
+          <p class="dl-file">ITRIQ-latest.dmg</p>
+        </article>
+        <article class="dl-card" data-os="win">
+          <div class="dl-head"><svg class="dl-glyph" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="28" rx="1.5"/><path d="M24 8v28M6 22h36M18 42h12M24 36v6"/></svg><div><h3>Windows</h3><p class="dl-ver">BETA · 0.8.6</p></div><span class="dl-badge" data-es="TU SISTEMA" data-en="YOUR SYSTEM">TU SISTEMA</span></div>
+          <ul class="dl-reqs">
+            <li data-es="Windows 10 u 11, 64 bits" data-en="Windows 10 or 11, 64-bit">Windows 10 u 11, 64 bits</li>
+            <li data-es="Instalador .exe" data-en=".exe installer">Instalador .exe</li>
+            <li data-es="El mismo código de licencia que en Mac" data-en="The same licence code as on the Mac">El mismo código de licencia que en Mac</li>
+          </ul>
+          <a class="btn dl-btn ghost" href="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe" download><span data-es="Descargar para Windows" data-en="Download for Windows" data-mine-es="Descargar para tu PC" data-mine-en="Download for your PC">Descargar para Windows</span></a>
+          <p class="dl-file">ITRIQ-Windows-latest.exe</p>
+          <details class="dl-warn"><summary><span data-es="¿Windows avisa al instalar?" data-en="Does Windows warn when installing?">¿Windows avisa al instalar?</span></summary>
+            <p data-es="El instalador aún no lleva firma de Microsoft: si Windows avisa («Windows protegió su PC»), pulsa «Más información» y «Ejecutar de todos modos»." data-en="The installer is not signed by Microsoft yet: if Windows warns («Windows protected your PC»), click «More info» and «Run anyway».">El instalador aún no lleva firma de Microsoft: si Windows avisa («Windows protegió su PC»), pulsa «Más información» y «Ejecutar de todos modos».</p></details>
+        </article>
+      </div>
+      <p class="dl-note" hidden data-es="ITRIQ es para ordenador (Mac o Windows): descárgalo desde el ordenador del show." data-en="ITRIQ is for computers (Mac or Windows): download it on the show computer.">ITRIQ es para ordenador (Mac o Windows): descárgalo desde el ordenador del show.</p>
+      <p class="fine" data-es="En Mac se actualiza sola cuando hay una versión nueva (nunca en mitad de un show)." data-en="On the Mac it updates itself when a new version is out (never in the middle of a show).">En Mac se actualiza sola cuando hay una versión nueva (nunca en mitad de un show).</p>
+    </section>
+
+    <section id="preguntas" class="section faq" data-cue="Preguntas">
+      <h2 data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</h2>
+      <div class="qa-list">
+        <details class="qa"><summary><span data-es="¿Funciona en Mac y en Windows?" data-en="Does it work on Mac and Windows?">¿Funciona en Mac y en Windows?</span></summary><p data-es="Sí. Es la misma app, con la misma interfaz y el mismo formato de show. La versión para Windows está en BETA (0.8.6) y algunas funciones, como las vistas por NDI®, son de momento solo para Mac." data-en="Yes. It is the same app, with the same interface and the same show format. The Windows version is in BETA (0.8.6) and a few features, such as the NDI® views, are Mac-only for now.">Sí. Es la misma app, con la misma interfaz y el mismo formato de show. La versión para Windows está en BETA (0.8.6) y algunas funciones, como las vistas por NDI®, son de momento solo para Mac.</p></details>
+        <details class="qa"><summary><span data-es="¿Qué pasa cuando acaban los 7 días?" data-en="What happens after the 7 days?">¿Qué pasa cuando acaban los 7 días?</span></summary><p data-es="Para seguir usándola, actívala con tu código de licencia desde la propia app. Tus shows siguen siendo tuyos: están en tu ordenador." data-en="To keep using it, activate it with your licence code from inside the app. Your shows stay yours: they are on your computer.">Para seguir usándola, actívala con tu código de licencia desde la propia app. Tus shows siguen siendo tuyos: están en tu ordenador.</p></details>
+        <details class="qa"><summary><span data-es="¿Cómo consigo una licencia?" data-en="How do I get a licence?">¿Cómo consigo una licencia?</span></summary><p data-es="Escríbenos a info@ingeniasonoraapps.com y te contamos las opciones para tu caso: una gira, un teatro, una productora…" data-en="Write to info@ingeniasonoraapps.com and we'll tell you the options for your case: a tour, a theatre, a production company…">Escríbenos a info@ingeniasonoraapps.com y te contamos las opciones para tu caso: una gira, un teatro, una productora…</p></details>
+        <details class="qa"><summary><span data-es="¿Puedo usarla en dos ordenadores?" data-en="Can I use it on two computers?">¿Puedo usarla en dos ordenadores?</span></summary><p data-es="Un código vale para Mac y para Windows, en un ordenador a la vez. Si cambias de equipo, «Pasar a este ordenador» mueve la licencia en un momento." data-en="One code works on Mac and Windows, on one computer at a time. If you switch machines, «Move to this computer» moves the licence in a moment.">Un código vale para Mac y para Windows, en un ordenador a la vez. Si cambias de equipo, «Pasar a este ordenador» mueve la licencia en un momento.</p></details>
+        <details class="qa"><summary><span data-es="¿Se actualiza sola?" data-en="Does it update itself?">¿Se actualiza sola?</span></summary><p data-es="En Mac, sí: te avisa cuando hay una versión nueva y nunca se actualiza en mitad de un show. En Windows, «Buscar actualizaciones» te dice si hay una versión nueva." data-en="On the Mac, yes: it tells you when a new version is out and never updates in the middle of a show. On Windows, «Check for updates» tells you if there is a new version.">En Mac, sí: te avisa cuando hay una versión nueva y nunca se actualiza en mitad de un show. En Windows, «Buscar actualizaciones» te dice si hay una versión nueva.</p></details>
+        <details class="qa"><summary><span data-es="¿Puedo traer mi show de QLab?" data-en="Can I bring my QLab show?">¿Puedo traer mi show de QLab?</span></summary><p data-es="Sí. Con el workspace abierto en QLab, ITRIQ lee sus cues a través de la API OSC oficial de QLab y los pasa a una lista." data-en="Yes. With the workspace open in QLab, ITRIQ reads its cues through QLab's official OSC API and turns them into a list.">Sí. Con el workspace abierto en QLab, ITRIQ lee sus cues a través de la API OSC oficial de QLab y los pasa a una lista.</p></details>
+        <details class="qa"><summary><span data-es="¿Qué mesas de mezclas controla?" data-en="Which mixing desks does it control?">¿Qué mesas de mezclas controla?</span></summary><p data-es="Midas M32, Behringer X32 y WING, y Yamaha QL, CL, DM7 y DM5. Allen &amp; Heath Qu, SQ, Avantis y dLive están en pruebas en la BETA." data-en="Midas M32, Behringer X32 and WING, and Yamaha QL, CL, DM7 and DM5. Allen &amp; Heath Qu, SQ, Avantis and dLive are in testing in the BETA.">Midas M32, Behringer X32 y WING, y Yamaha QL, CL, DM7 y DM5. Allen &amp; Heath Qu, SQ, Avantis y dLive están en pruebas en la BETA.</p></details>
+        <details class="qa"><summary><span data-es="¿Mis shows salen de mi ordenador?" data-en="Do my shows leave my computer?">¿Mis shows salen de mi ordenador?</span></summary><p data-es="No. Tus shows, cues, medios y ajustes se guardan en tu ordenador, en las carpetas que tú eliges, y la app no lleva analítica ni publicidad." data-en="No. Your shows, cues, media and settings are saved on your computer, in folders you choose, and the app has no analytics or advertising.">No. Tus shows, cues, medios y ajustes se guardan en tu ordenador, en las carpetas que tú eliges, y la app no lleva analítica ni publicidad.</p></details>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <h2 data-es="Hablemos" data-en="Let's talk">Hablemos</h2>
+      <p class="section-lead" data-es="¿Una gira, un teatro, un evento? Cuéntanos qué necesitas." data-en="A tour, a theatre, an event? Tell us what you need.">¿Una gira, un teatro, un evento? Cuéntanos qué necesitas.</p>
+      <a class="btn ghost" href="mailto:info@ingeniasonoraapps.com">info@ingeniasonoraapps.com</a>
+    </section>
+  </main>
+
+  <footer class="foot cols">
+    <div class="foot-grid">
+      <div class="fcol fbrand">
+        <img src="/img/wordmark.svg?v=2" alt="ITRIQ" width="99" height="30">
+        <p data-es="Control de show profesional para Mac y Windows. Hecho para el directo." data-en="Professional show control for Mac and Windows. Made for live.">Control de show profesional para Mac y Windows. Hecho para el directo.</p>
+      </div>
+      <nav class="fcol" aria-label="ITRIQ">
+        <p class="fhead" data-es="PRODUCTO" data-en="PRODUCT">PRODUCTO</p>
+        <a href="#funciones" data-es="Funciones" data-en="Features">Funciones</a>
+        <a href="#modos" data-es="Modos" data-en="Modes">Modos</a>
+        <a href="#programas" data-es="Programas" data-en="Programs">Programas</a>
+        <a href="#mesas" data-es="Mesas" data-en="Desks">Mesas</a>
+      </nav>
+      <nav class="fcol" aria-label="BETA">
+        <p class="fhead" data-es="DESCARGAR" data-en="DOWNLOAD">DESCARGAR</p>
+        <a href="#descargar" data-es="Mac y Windows" data-en="Mac and Windows">Mac y Windows</a>
+        <a href="#windows" data-es="ITRIQ para Windows" data-en="ITRIQ for Windows">ITRIQ para Windows</a>
+        <a href="#preguntas" data-es="Preguntas frecuentes" data-en="FAQ">Preguntas frecuentes</a>
+      </nav>
+      <nav class="fcol" aria-label="Legal">
+        <p class="fhead" data-es="LEGAL" data-en="LEGAL">LEGAL</p>
+        <a href="/privacidad.html" data-es="Privacidad" data-en="Privacy">Privacidad</a>
+        <a href="/cookies.html" data-es="Cookies" data-en="Cookies">Cookies</a>
+        <button type="button" data-cookies data-es="Ajustar cookies" data-en="Cookie settings">Ajustar cookies</button>
+      </nav>
+      <div class="fcol">
+        <p class="fhead" data-es="CONTACTO" data-en="CONTACT">CONTACTO</p>
+        <a href="mailto:info@ingeniasonoraapps.com">info@ingeniasonoraapps.com</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span><img src="/img/mark.png" alt="" width="14" height="17"> © <span id="year">2026</span> INGENIA SONORA</span>
+    <p class="legal" data-es="ITRIQ™ es independiente y no está afiliado a los dueños de las marcas que nombra. Mac, macOS, Keynote, Apple Music, Windows, PowerPoint, Microsoft Teams, Zoom, Resolume, vMix, QLab, Spotify, Midas, Behringer, Yamaha, Allen &amp; Heath, Loupedeck, Stream Deck y Companion son marcas de sus respectivos dueños. NDI® es una marca registrada de Vizrt NDI AB."
+       data-en="ITRIQ™ is independent and not affiliated with the owners of the trademarks it mentions. Mac, macOS, Keynote, Apple Music, Windows, PowerPoint, Microsoft Teams, Zoom, Resolume, vMix, QLab, Spotify, Midas, Behringer, Yamaha, Allen &amp; Heath, Loupedeck, Stream Deck and Companion are trademarks of their respective owners. NDI® is a registered trademark of Vizrt NDI AB.">ITRIQ™ es independiente y no está afiliado a los dueños de las marcas que nombra. Mac, macOS, Keynote, Apple Music, Windows, PowerPoint, Microsoft Teams, Zoom, Resolume, vMix, QLab, Spotify, Midas, Behringer, Yamaha, Allen &amp; Heath, Loupedeck, Stream Deck y Companion son marcas de sus respectivos dueños. NDI® es una marca registrada de Vizrt NDI AB.</p>
+    </div>
+  </footer>
+
+  <script src="/consent.js?v=41"></script>
+  <script src="/particles.js?v=78"></script>
+  <script src="/main.js?v=65"></script>
+  <script src="/demo.js?v=41"></script>
+  <script src="/story.js?v=80"></script>
+  <script src="/wave.js?v=1"></script>
+</body>
+</html>

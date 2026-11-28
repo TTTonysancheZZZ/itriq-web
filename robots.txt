@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /privacidad.html
+Disallow: /cookies.html
