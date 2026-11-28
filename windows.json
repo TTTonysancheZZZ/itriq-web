@@ -1,5 +1,5 @@
 {
-  "version": "0.8.7",
+  "version": "0.8.8",
   "url": "https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe",
-  "notes": "La activación de licencias funciona aunque haya bloqueos de Cloudflare (segunda puerta en Azure). Incluye todo lo de la 0.8.6."
+  "notes": "Sistema de licencias blindado y más protección contra copias modificadas. Incluye todo lo de la 0.8.7."
 }
