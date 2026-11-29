@@ -7,7 +7,7 @@
 // Los mismos IDs van en el PRICE_MAP del servidor de licencias (src/index.ts) para que el webhook case la compra.
 (function () {
   "use strict";
-  var PADDLE_READY = false;                 // ← true cuando Paddle Live esté configurado
+  var PADDLE_READY = true;                  // LIVE — Paddle aprobó cuenta+dominio 2026-11-29, venta activa
   var PADDLE_ENV = "production";             // Live
   var PADDLE_TOKEN = "live_aec2f808b623fddb6bff5048c33"; // client-side token Live (público)
   // IDs de precio/descuento de Paddle. PENDIENTE: recrear con los precios nuevos y pegar aquí.
