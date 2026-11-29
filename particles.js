@@ -33,6 +33,9 @@
     g.fillStyle = r; g.fillRect(0, 0, 64, 64); return c;
   }
   var puff = sprite("rgba(235,250,245,0.95)", "rgba(200,235,225,0.35)");
+  // Light mode (html[data-theme="light"]): the mark is ink on a light stage — painted over instead of added as light.
+  var puffL = sprite("rgba(17,19,23,0.45)", "rgba(17,19,23,0.12)");
+  var LIGHT = false, ADD = "lighter";
   // Deep space: a few faint stars drifting.
   var stars = [], look = { x: 0, y: 0 };
   for (var si = 0; si < 180; si++) stars.push({ x: (Math.random() * 2 - 1), y: (Math.random() * 2 - 1), z: 0.05 + Math.random() * 0.95 });
@@ -95,6 +98,7 @@
   var mode = "mark", BOX = { x0: 0, y0: 0, x1: 0, y1: 0 }, A = null;
   // The wordmark, vector (drawn at whatever size: the points are sampled from it and the sharp wordmark is it).
   var WM = new Image(); WM.src = "/img/wordmark.svg?v=2";
+  var WMD = new Image(); WMD.src = "/img/wordmark-dark.svg?v=1";
   var WM2 = WM;
   // 1 = the sharp drawing, 0 = points; which drawing that sharp picture is (it fades out where it was when the points
   // leave for the other one); when the pointer was last over the drawing; whether it was over it last frame.
@@ -111,13 +115,14 @@
   function crispCanvases(kind, bw, bh) {
     var w = Math.round(bw * DPR), h = Math.round(bh * DPR);
     if (w < 2 || h < 2) return null;
-    if (kind === "word" && !(WM.complete && WM.naturalWidth)) return null;
+    var wm = LIGHT ? WMD : WM;
+    if (kind === "word" && !(wm.complete && wm.naturalWidth)) return null;
     var c = CR[kind];
-    if (c.sharp && c.w === w && c.h === h) return c;
+    if (c.sharp && c.w === w && c.h === h && c.light === LIGHT) return c;
     var pad = Math.round(18 * DPR);
     var sh = document.createElement("canvas"); sh.width = w; sh.height = h;
     var sc = sh.getContext("2d"); sc.imageSmoothingEnabled = true; sc.imageSmoothingQuality = "high";
-    if (kind === "word") sc.drawImage(WM, 0, 0, w, h);
+    if (kind === "word") sc.drawImage(wm, 0, 0, w, h);
     else {
       sc.scale(w / 132, h / 152); sc.translate(6, 6); sc.fillStyle = "#00EBA3";
       GEOM.polys.forEach(function (poly) { sc.beginPath(); poly.forEach(function (p, i) { i ? sc.lineTo(p[0], p[1]) : sc.moveTo(p[0], p[1]); }); sc.closePath(); sc.fill(); });
@@ -126,7 +131,7 @@
     var bc = bl.getContext("2d");
     if (canFilter) bc.filter = "blur(" + Math.round(7 * DPR) + "px)";
     bc.drawImage(sh, pad, pad);
-    CR[kind] = { sharp: sh, blur: bl, w: w, h: h, pad: pad };
+    CR[kind] = { sharp: sh, blur: bl, w: w, h: h, pad: pad, light: LIGHT };
     return CR[kind];
   }
   // The pointer near the triangle itself (not the empty corners of its box): inside the outer outline or within
@@ -377,8 +382,9 @@
     var up = focus > 0.01 || rest > 0.01;
     if (up !== raised) { raised = up; cv.classList.toggle("over", up); }
 
+    LIGHT = document.documentElement.getAttribute("data-theme") === "light"; ADD = LIGHT ? "source-over" : "lighter";
     // ── Stars (screen blend).
-    ctx.globalCompositeOperation = "lighter";
+    ctx.globalCompositeOperation = ADD;
     var lx = mouse.x > -999 ? (mouse.x - W / 2) / W : 0, ly = mouse.y > -999 ? (mouse.y - H / 2) / H : 0;
     look.x += (lx - look.x) * Math.min(1, dt * 2.5); look.y += (ly - look.y) * Math.min(1, dt * 2.5);
     var fov = Math.max(W, H) * 0.5, scx = W / 2, scy = H * 0.48, starsIn = Math.min(1, Math.max(0, (t - 0.6) / 2));
@@ -391,7 +397,7 @@
       var al = Math.min(1, (1 - st0.z) * 1.3) * 0.5 * starsIn;
       if (al < 0.01) continue;
       var r0 = Math.max(0.5, (1 - st0.z) * 1.5);
-      ctx.fillStyle = "rgba(210,255,240," + (al * (0.55 + 0.45 * Math.sin(t * 1.6 + s2))) + ")";
+      ctx.fillStyle = (LIGHT ? "rgba(17,19,23," : "rgba(210,255,240,") + (al * (0.55 + 0.45 * Math.sin(t * 1.6 + s2))) + ")";
       ctx.fillRect(px - r0 / 2, py - r0 / 2, r0, r0);
     }
 
@@ -399,10 +405,10 @@
     var shade = Math.max(0.62 * focus, 0.42 * rest);
     if (shade > 0.01) {
       ctx.globalCompositeOperation = "source-over";
-      ctx.fillStyle = "rgba(0,0,0," + shade + ")";
+      ctx.fillStyle = (LIGHT ? "rgba(245,246,248," : "rgba(0,0,0,") + shade + ")";
       ctx.fillRect(0, 0, W, H);
     }
-    ctx.globalCompositeOperation = "lighter";
+    ctx.globalCompositeOperation = ADD;
 
     // The pointer is a stage light: a soft pool of light where it goes (it fades while focusing or resting).
     var pool = 1 - Math.max(focus, rest);
@@ -487,7 +493,7 @@
       if (hz > 0 && i % PUFF === 0) {
         var size = (p.s + 14 + (p.smoke > 0.05 ? p.smoke * 46 : 18 + fl * 20)) * PUFFS;
         ctx.globalAlpha = Math.min(1, (hz + lit * 0.06 * p.smoke) * p.a * PUFFA * fade * pointsK);
-        ctx.drawImage(puff, p.x - size / 2, p.y - size / 2, size, size);
+        ctx.drawImage(LIGHT ? puffL : puff, p.x - size / 2, p.y - size / 2, size, size);
         ctx.globalAlpha = 1;
       }
       if (p.smoke > 0.05) a *= 1 - p.smoke;
@@ -507,7 +513,7 @@
     // Draw the points, bucket by bucket.
     // Painted over, not added, and always the brand's own green (#00EBA3): light added on light turned the dense
     // green into cyan, worst with the house lights down.
-    var CL = ["0,235,163", "225,255,245", Math.round(228 + focus * 27) + "," + Math.round(234 + focus * 21) + "," + Math.round(240 + focus * 15)];
+    var CL = LIGHT ? ["0,178,122", "17,19,23", "17,19,23"] : ["0,235,163", "225,255,245", Math.round(228 + focus * 27) + "," + Math.round(234 + focus * 21) + "," + Math.round(240 + focus * 15)];
     ctx.globalCompositeOperation = "source-over";
     for (var bc = 0; bc < BK.length; bc++) {
       var arr = BK[bc]; if (!arr.length) continue;
@@ -515,7 +521,7 @@
       ctx.beginPath();
       for (var q = 0; q < arr.length; q += 3) ctx.rect(arr[q], arr[q + 1], arr[q + 2], arr[q + 2]);
       ctx.fill();
-      if (bc === BK.length - 1) ctx.globalCompositeOperation = "lighter";
+      if (bc === BK.length - 1) ctx.globalCompositeOperation = ADD;
     }
     // ── The sharp drawing over the points it was built from (in the same place, drawn after the house lights).
     var cr = logoA > 0.003 && CP ? crispCanvases(crispOf, CP.w, CP.h) : null;
@@ -527,20 +533,21 @@
       // The triangle keeps a faint halo of its own light, which swells while the pointer rests on it (house lights
       // down), as its points glowed.
       var haloA = crispOf === "mark" ? logoA * sk * (0.16 + 0.5 * focus) : 0;
-      if (haloA > 0.003) { ctx.globalCompositeOperation = "lighter"; ctx.globalAlpha = haloA; ctx.drawImage(cr.blur, CP.x - pd, CP.y - pd, bw + pd * 2, bh + pd * 2); }
+      if (haloA > 0.003) { ctx.globalCompositeOperation = ADD; ctx.globalAlpha = haloA; ctx.drawImage(cr.blur, CP.x - pd, CP.y - pd, bw + pd * 2, bh + pd * 2); }
       ctx.globalCompositeOperation = "source-over";
       if (softA > 0.003) { ctx.globalAlpha = softA; ctx.drawImage(cr.blur, CP.x - pd, CP.y - pd, bw + pd * 2, bh + pd * 2); }
       ctx.globalAlpha = logoA * sk;
       ctx.drawImage(cr.sharp, CP.x, CP.y, bw, bh);
       ctx.globalAlpha = 1;
-      ctx.globalCompositeOperation = "lighter";
+      ctx.globalCompositeOperation = ADD;
     }
     // ── Puuum: a soft bloom of light floods the whole stage from the drawing, then ebbs away.
     if (A && la >= 0 && la < 1.1) {
       var F = la < 0.07 ? la / 0.07 : Math.pow(Math.max(0, 1 - (la - 0.07) / 1.03), 2.2);
       var fx = A.ox + 40 * A.scale, fy = A.oy + 70 * A.scale, fr = Math.max(W, H) * (0.9 + la * 0.5);
       var fg = ctx.createRadialGradient(fx, fy, 0, fx, fy, fr);
-      fg.addColorStop(0, "rgba(235,255,248," + (0.75 * F) + ")"); fg.addColorStop(0.18, "rgba(150,255,215," + (0.35 * F) + ")");
+      if (LIGHT) { fg.addColorStop(0, "rgba(0,235,163," + (0.32 * F) + ")"); fg.addColorStop(0.18, "rgba(0,235,163," + (0.2 * F) + ")"); }
+      else { fg.addColorStop(0, "rgba(235,255,248," + (0.75 * F) + ")"); fg.addColorStop(0.18, "rgba(150,255,215," + (0.35 * F) + ")"); }
       fg.addColorStop(0.5, "rgba(0,235,163," + (0.12 * F) + ")"); fg.addColorStop(1, "rgba(0,235,163,0)");
       ctx.fillStyle = fg; ctx.fillRect(0, 0, W, H);
     }
@@ -561,8 +568,8 @@
       ctx.save();
       if (canFilter) {
         ctx.filter = "blur(" + (blur * 2.6).toFixed(1) + "px)"; ctx.fillStyle = "rgba(0,235,163," + I + ")"; arrowPath(); ctx.fill(); ctx.fill();
-        ctx.filter = "blur(" + blur.toFixed(1) + "px)"; ctx.fillStyle = "rgba(235,255,248," + I + ")"; arrowPath(); ctx.fill();
-        ctx.filter = "blur(" + (blur * 0.6).toFixed(1) + "px)"; ctx.fillStyle = "rgba(255,255,255," + (I * (1 - focusPull * 0.5)) + ")"; arrowPath(); ctx.fill();
+        ctx.filter = "blur(" + blur.toFixed(1) + "px)"; ctx.fillStyle = (LIGHT ? "rgba(0,185,128," : "rgba(235,255,248,") + I + ")"; arrowPath(); ctx.fill();
+        ctx.filter = "blur(" + (blur * 0.6).toFixed(1) + "px)"; ctx.fillStyle = (LIGHT ? "rgba(0,120,85," : "rgba(255,255,255,") + (I * (1 - focusPull * 0.5)) + ")"; arrowPath(); ctx.fill();
         ctx.filter = "none";
       } else {
         ctx.shadowColor = "rgba(0,235,163," + I + ")"; ctx.shadowBlur = blur * 3; ctx.fillStyle = "rgba(235,255,248," + (0.85 * I) + ")"; arrowPath(); ctx.fill();
@@ -571,7 +578,7 @@
       ctx.restore();
       // Its light spills onto the stage.
       var bx = px0([57.5]) - 20 * A.scale, by = A.oy + 70 * A.scale, br = 90 * A.scale;
-      ctx.globalAlpha = 0.35 * I; ctx.drawImage(puff, bx - br, by - br * 0.6, br * 2, br * 1.2); ctx.globalAlpha = 1;
+      ctx.globalAlpha = 0.35 * I; ctx.drawImage(LIGHT ? puffL : puff, bx - br, by - br * 0.6, br * 2, br * 1.2); ctx.globalAlpha = 1;
     }
     ctx.globalCompositeOperation = "source-over";
     requestAnimationFrame(frame);
