@@ -15,9 +15,10 @@
   <!-- Mientras no esté registrada la marca: fuera de los buscadores (quitar al publicar). -->
   <link rel="icon" type="image/png" href="/img/favicon-64.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-  <script>(function(h){h.classList.add("js");if(!location.hash&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))h.classList.add("intro")})(document.documentElement)</script>
-  <link rel="stylesheet" href="/styles.css?v=86">
+  <script>(function(h){h.classList.add("js")})(document.documentElement)</script>
+  <link rel="stylesheet" href="/styles.css?v=88">
   <script src="/theme.js?v=1"></script>
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 </head>
 <body>
   <div class="flares" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -27,6 +28,7 @@
   <header class="top">
     <a class="brand" href="/" aria-label="ITRIQ™"><img src="/img/wordmark.svg?v=2" alt="ITRIQ" width="119" height="36"><sup class="tm" aria-hidden="true">™</sup></a>
     <nav>
+      <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
       <a href="#funciones" data-es="Funciones" data-en="Features">Funciones</a>
       <a href="#interfaz" data-es="Interfaz" data-en="Interface">Interfaz</a>
       <a href="#modos" data-es="Modos" data-en="Modes">Modos</a>
@@ -34,6 +36,7 @@
       <a href="#presentaciones" data-es="Ponente" data-en="Speaker">Ponente</a>
       <a href="#mesas" data-es="Mesas" data-en="Desks">Mesas</a>
       <a href="#pruebalo" data-es="Pruébalo" data-en="Try it">Pruébalo</a>
+      <a href="#precios" data-es="Precios" data-en="Pricing">Precios</a>
       <a href="#descargar" class="nav-cta" data-es="BETA" data-en="BETA">BETA</a>
       <button class="theme" type="button" aria-label="Cambiar a modo claro"><svg class="th-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="th-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.3 8.3 0 0 1 9.4 4a8.3 8.3 0 1 0 10.6 10.6z"/></svg></button>
       <button class="lang" type="button" aria-label="Idioma / Language">EN</button>
@@ -544,6 +547,58 @@
       <p class="fine" data-es="Se actualiza sola cuando hay una versión nueva, en Mac y en Windows (nunca en mitad de un show). Para empezar la prueba y para activar la licencia hace falta internet." data-en="It updates itself when a new version is out, on Mac and Windows (never in the middle of a show). Starting the trial and activating your licence need an internet connection.">Se actualiza sola cuando hay una versión nueva, en Mac y en Windows (nunca en mitad de un show). Para empezar la prueba y para activar la licencia hace falta internet.</p>
     </section>
 
+    <section id="precios" class="section pricing" data-cue="Precios">
+      <h2 data-es="Precios" data-en="Pricing">Precios</h2>
+      <p class="section-lead" data-es="Una sola compra, todo ITRIQ: audio, vídeo, timecode, presentaciones y control de mesa. El mismo código para Mac y Windows."
+         data-en="One purchase, all of ITRIQ: audio, video, timecode, presentations and desk control. The same code for Mac and Windows.">Una sola compra, todo ITRIQ: audio, vídeo, timecode, presentaciones y control de mesa. El mismo código para Mac y Windows.</p>
+      <div class="pr-badge" data-es="⚡ Precios de lanzamiento · −20% · primeras 100 licencias o 2 meses" data-en="⚡ Launch pricing · −20% · first 100 licences or 2 months">⚡ Precios de lanzamiento · −20% · primeras 100 licencias o 2 meses</div>
+      <div class="pr-cards">
+
+        <article class="pr-card pr-card--feat">
+          <div class="pr-tag" data-es="La más elegida" data-en="Most popular">La más elegida</div>
+          <h3 data-es="Licencia perpetua" data-en="Perpetual licence">Licencia perpetua</h3>
+          <p class="pr-price"><s>299,99&nbsp;€</s> <strong>239,99&nbsp;€</strong></p>
+          <p class="pr-sub" data-es="Pago único" data-en="One-time payment">Pago único</p>
+          <ul class="pr-feats">
+            <li data-es="2 años de actualizaciones incluidas" data-en="2 years of updates included">2 años de actualizaciones incluidas</li>
+            <li data-es="Después, funciona para siempre en esa versión" data-en="After that, it works forever on that version">Después, funciona para siempre en esa versión</li>
+            <li data-es="1 ordenador · Mac y Windows" data-en="1 computer · Mac and Windows">1 ordenador · Mac y Windows</li>
+          </ul>
+          <button class="btn primary pr-buy" data-plan="perpetual" data-es="Comprar" data-en="Buy">Comprar</button>
+        </article>
+
+        <article class="pr-card">
+          <h3 data-es="Suscripción anual" data-en="Annual subscription">Suscripción anual</h3>
+          <p class="pr-price"><s>179,99&nbsp;€</s> <strong>143,99&nbsp;€</strong><span class="pr-per" data-es="/año" data-en="/year">/año</span></p>
+          <p class="pr-sub" data-es="Facturación anual" data-en="Billed yearly">Facturación anual</p>
+          <ul class="pr-feats">
+            <li data-es="Todas las actualizaciones mientras esté activa" data-en="All updates while it is active">Todas las actualizaciones mientras esté activa</li>
+            <li data-es="1 ordenador · Mac y Windows" data-en="1 computer · Mac and Windows">1 ordenador · Mac y Windows</li>
+            <li data-es="Cancela cuando quieras" data-en="Cancel anytime">Cancela cuando quieras</li>
+          </ul>
+          <button class="btn ghost pr-buy" data-plan="annual" data-es="Suscribirme" data-en="Subscribe">Suscribirme</button>
+        </article>
+
+        <article class="pr-card">
+          <h3 data-es="Suscripción mensual" data-en="Monthly subscription">Suscripción mensual</h3>
+          <p class="pr-price"><s>19,99&nbsp;€</s> <strong>15,99&nbsp;€</strong><span class="pr-per" data-es="/mes" data-en="/month">/mes</span></p>
+          <p class="pr-sub" data-es="Para shows puntuales" data-en="For one-off shows">Para shows puntuales</p>
+          <ul class="pr-feats">
+            <li data-es="Todas las actualizaciones" data-en="All updates">Todas las actualizaciones</li>
+            <li data-es="1 ordenador · Mac y Windows" data-en="1 computer · Mac and Windows">1 ordenador · Mac y Windows</li>
+            <li data-es="Cancela cuando quieras" data-en="Cancel anytime">Cancela cuando quieras</li>
+          </ul>
+          <button class="btn ghost pr-buy" data-plan="monthly" data-es="Suscribirme" data-en="Subscribe">Suscribirme</button>
+        </article>
+
+      </div>
+      <p id="pr-soon" class="pr-soon" hidden data-es="La compra se abre muy pronto. Mientras tanto, prueba la BETA 7 días gratis o escríbenos a info@ingeniasonoraapps.com."
+         data-en="Buying opens very soon. In the meantime, try the BETA free for 7 days or write to info@ingeniasonoraapps.com.">La compra se abre muy pronto. Mientras tanto, prueba la BETA 7 días gratis o escríbenos a info@ingeniasonoraapps.com.</p>
+      <p class="pr-trial" data-es="¿Aún no te decides?" data-en="Not sure yet?">¿Aún no te decides? <a href="#descargar" data-es="Prueba 7 días gratis." data-en="Try it free for 7 days.">Prueba 7 días gratis.</a></p>
+      <p class="fine" data-es="Pago seguro con Paddle, que actúa como vendedor y emite la factura con el IVA de tu país. Una licencia = un ordenador a la vez; puedes mudarla de equipo desde la propia app."
+         data-en="Secure payment with Paddle, which acts as the seller and issues the invoice with your country's VAT. One licence = one computer at a time; you can move it between computers from the app.">Pago seguro con Paddle, que actúa como vendedor y emite la factura con el IVA de tu país. Una licencia = un ordenador a la vez; puedes mudarla de equipo desde la propia app.</p>
+    </section>
+
     <section id="preguntas" class="section faq" data-cue="Preguntas">
       <h2 data-es="Preguntas frecuentes" data-en="Frequently asked questions">Preguntas frecuentes</h2>
       <div class="qa-list">
@@ -586,6 +641,8 @@
       </nav>
       <nav class="fcol" aria-label="Legal">
         <p class="fhead" data-es="LEGAL" data-en="LEGAL">LEGAL</p>
+        <a href="/terminos.html" data-es="Términos" data-en="Terms">Términos</a>
+        <a href="/reembolsos.html" data-es="Reembolsos" data-en="Refunds">Reembolsos</a>
         <a href="/aviso-legal.html" data-es="Aviso legal" data-en="Legal notice">Aviso legal</a>
         <a href="/privacidad.html" data-es="Privacidad" data-en="Privacy">Privacidad</a>
         <a href="/cookies.html" data-es="Cookies" data-en="Cookies">Cookies</a>
@@ -609,5 +666,6 @@
   <script src="/demo.js?v=41"></script>
   <script src="/story.js?v=81"></script>
   <script src="/wave.js?v=2"></script>
+  <script src="/buy.js?v=1"></script>
 </body>
 </html>
