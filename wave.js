@@ -128,9 +128,10 @@
     slice(0, playX, 1);
     slice(playX, w, 0.55);
     ctx.globalAlpha = 1;
-    ctx.fillStyle = "rgba(255,255,255,.09)";
+    var ink = document.documentElement.getAttribute("data-theme") === "light" ? "17,19,23" : "255,255,255"; // light mode: dark ink
+    ctx.fillStyle = "rgba(" + ink + ",.09)";
     ctx.fillRect(0, Math.round(h / 2), w, Math.max(1, Math.round(DPR * 0.5)));
-    ctx.fillStyle = "rgba(255,255,255," + (0.35 + 0.6 * power).toFixed(3) + ")";
+    ctx.fillStyle = "rgba(" + ink + "," + (0.35 + 0.6 * power).toFixed(3) + ")";
     ctx.fillRect(playX, 0, Math.max(1, Math.round(DPR)), h);
   }
 

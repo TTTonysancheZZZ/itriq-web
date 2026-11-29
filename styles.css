@@ -1034,8 +1034,7 @@ html[data-theme="light"] {
   --green-ink: #007a53;
 }
 /* Dark islands: hardware and the app keep their own (dark) ink. */
-html[data-theme="light"] :is(.hero, .rack, .device, .demo-wrap, .speaker, .speaker-mock, .cdesk, .tc-hud, .gal-view, .skin-view,
-  .frame, .desks figure, .projector) {
+html[data-theme="light"] :is(.hero, .gal-view, .skin-view, .frame, .demo-stage) {
   color-scheme: dark;
   --bg: #000; --bg2: #0b0c0e; --panel: #131417; --line: #24262b;
   --text: #f2f3f5; --dim: #a3a7ae; --faint: #6b7078;
@@ -1111,3 +1110,96 @@ html[data-theme="light"] .todo { color: #7a5f00; background: rgba(242,210,74,.25
 html[data-theme="light"] .foot.cols { background: #eceef1; }
 html[data-theme="light"] .foot { border-top-color: rgba(17,19,23,.08); }
 html[data-theme="light"] .foot .legal { color: #6c7179; }
+
+/* ── Light panels of our own (owner, 29-11-2026: «fondo light y texto negro»; screenshots stay dark) ── */
+/* Rack: silver aluminium faceplates, light LCDs — as the app's Rack skin in light. */
+html[data-theme="light"] .rack::before, html[data-theme="light"] .rack::after {
+  background: repeating-linear-gradient(180deg, transparent 0 18px, #9aa0a8 18px 26px, transparent 26px 44px), linear-gradient(90deg, #e3e6ea, #cfd3d9); }
+html[data-theme="light"] .unit { background: linear-gradient(180deg, #fbfbfc 0%, #eef0f2 48%, #e2e5e9 100%); border-color: #c6cbd2;
+  box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(17,19,23,.12), 0 10px 26px rgba(17,19,23,.10); }
+html[data-theme="light"] .unit:hover { border-color: rgba(0,150,100,.45); box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(17,19,23,.12), 0 16px 36px rgba(17,19,23,.14); }
+html[data-theme="light"] .ear { background: linear-gradient(90deg, #e9ecef, #d8dce1); }
+html[data-theme="light"] .ear.l { border-right-color: #c3c8cf; } html[data-theme="light"] .ear.r { border-left-color: #c3c8cf; }
+html[data-theme="light"] .ear::before, html[data-theme="light"] .ear::after { background: radial-gradient(circle at 35% 35%, #ffffff, #b9bec5 60%, #8e949c); box-shadow: inset 0 0 0 1px rgba(17,19,23,.25); }
+html[data-theme="light"] .u-led { background: #c9ced4; box-shadow: inset 0 0 0 1px rgba(17,19,23,.2); }
+html[data-theme="light"] .unit.on .u-led { background: var(--green); box-shadow: 0 0 8px rgba(0,200,140,.7); }
+html[data-theme="light"] .u-disp:not(.pgmview) { border-color: #b8bec6; background: #e6ebe8; box-shadow: inset 0 1px 3px rgba(17,19,23,.18); }
+html[data-theme="light"] .u-disp::after { background: linear-gradient(180deg, rgba(255,255,255,.5), transparent 40%); }
+html[data-theme="light"] .u-disp.wave { background: #eef1f0; }
+html[data-theme="light"] .u-disp.tc .tcv, html[data-theme="light"] .u-disp.tc .tcw { color: #b4bfba; }
+html[data-theme="light"] .unit.on .u-disp.tc .tcv, html[data-theme="light"] .unit.on .u-disp.tc .tcw { color: var(--green-ink); text-shadow: none; }
+html[data-theme="light"] .u-disp.faders i { background: #b9c0c7; }
+html[data-theme="light"] .u-disp.faders i::after { background: linear-gradient(180deg, #3a3f46, #15181c); box-shadow: 0 2px 3px rgba(17,19,23,.3); }
+html[data-theme="light"] .u-disp.pads i { background: #d9dfdc; border-color: #c4ccc8; }
+html[data-theme="light"] .unit.on .u-disp.pads i { animation-name: padL; }
+@keyframes padL { 0%, 70% { background: #d9dfdc; box-shadow: none; } 72%, 88% { background: var(--green); box-shadow: 0 0 8px rgba(0,200,140,.5); } }
+html[data-theme="light"] .u-disp.remote .ph { border-color: #a9b0b8; }
+html[data-theme="light"] .unit.on .u-disp.remote .ph { border-color: #4a5058; }
+html[data-theme="light"] .u-disp.cpu i { background: #d5dbd8; box-shadow: none; }
+html[data-theme="light"] .u-disp.cpu i::after { background: rgba(17,19,23,.75); }
+html[data-theme="light"] .u-disp.cpu .cpu-lim em { color: #b2363b; }
+
+/* Modes: the app window in light. */
+html[data-theme="light"] .device { background: #fbfbfc; border-color: #cdd2d8; box-shadow: 0 40px 100px -30px rgba(17,19,23,.28), 0 0 0 1px rgba(17,19,23,.03); }
+html[data-theme="light"] .device-bar { background: #eceef1; border-bottom-color: #d6dae0; }
+html[data-theme="light"] .device-bar i { background: #c9ced4; }
+html[data-theme="light"] .m-row { background: #eef0f3; }
+html[data-theme="light"] .m-row.sb { background: rgba(0,200,140,.12); box-shadow: inset 0 0 0 1.5px rgba(0,150,100,.6); color: var(--text); }
+html[data-theme="light"] .m-row.run { color: var(--text); }
+html[data-theme="light"] .m-pads i { background: color-mix(in srgb, var(--c) 16%, #fff); border-color: color-mix(in srgb, var(--c) 55%, transparent); }
+html[data-theme="light"] .m-pads i span { color: #111317; }
+html[data-theme="light"] .m-lane { background: #eef0f3; }
+html[data-theme="light"] .m-lane i { background: color-mix(in srgb, var(--c) 22%, #fff); color: #111317; }
+html[data-theme="light"] .m-playhead { background: #111317; box-shadow: none; }
+html[data-theme="light"] .m-col { background: #eef0f3; }
+html[data-theme="light"] .m-col i { background: color-mix(in srgb, var(--c, #bbb) 22%, #fff); }
+html[data-theme="light"] .m-col.live b { color: var(--green-ink); }
+html[data-theme="light"] .m-slide { box-shadow: 0 0 0 1px #d6dae0; }
+html[data-theme="light"] .m-fader { background: #d6dae0; } html[data-theme="light"] .m-fader i { background: #2b2f35; }
+
+/* Speaker screen and the small speaker mock */
+html[data-theme="light"] .speaker, html[data-theme="light"] .speaker-mock { background: #fbfbfc; border-color: #cdd2d8; box-shadow: 0 30px 80px -30px rgba(17,19,23,.3); }
+html[data-theme="light"] .sp-clock { color: var(--text); border-color: rgba(17,19,23,.2); }
+html[data-theme="light"] .sp-clock.warn { color: #b25e12; border-color: rgba(178,94,18,.5); }
+html[data-theme="light"] .sp-clock.blink { color: #111317; }
+html[data-theme="light"] .sp-body small.g { color: var(--green-ink); }
+html[data-theme="light"] :is(.sp-mini, .sp-next) { box-shadow: 0 0 0 1px #d6dae0; }
+html[data-theme="light"] .sp-notes, html[data-theme="light"] .sm-notes { background: #eef0f3; }
+html[data-theme="light"] .sp-note { color: var(--text); }
+html[data-theme="light"] .sp-msg, html[data-theme="light"] .sm-msg { box-shadow: 0 16px 40px rgba(17,19,23,.25); }
+html[data-theme="light"] .deck { box-shadow: 0 30px 80px -30px rgba(17,19,23,.3), 0 0 0 1px #d6dae0; }
+
+/* Cookie desk */
+html[data-theme="light"] .cdesk { background: linear-gradient(180deg, rgba(255,255,255,.97), rgba(240,242,245,.97)); border-color: #cdd2d8;
+  box-shadow: 0 30px 70px -20px rgba(17,19,23,.35), 0 0 0 1px rgba(0,150,100,.06); }
+html[data-theme="light"] .cd-beam { background: linear-gradient(100deg, transparent, rgba(0,200,140,.12), transparent); }
+html[data-theme="light"] .cd-ch { background: #f3f5f7; border-color: #d6dae0; }
+html[data-theme="light"] .cd-ch.up { border-color: rgba(0,150,100,.45); background: linear-gradient(180deg, rgba(0,200,140,.10), #f3f5f7 60%); }
+html[data-theme="light"] .cd-chled { background: #c9ced4; }
+html[data-theme="light"] .cd-track::before { background: #c4c9d0; box-shadow: inset 0 1px 2px rgba(17,19,23,.3); }
+html[data-theme="light"] .cd-scale i { background: #d0d5db; }
+html[data-theme="light"] .cd-knob { background: linear-gradient(180deg, #4a5058, #1d2025); box-shadow: 0 3px 8px rgba(17,19,23,.35), inset 0 1px 0 rgba(255,255,255,.2); }
+html[data-theme="light"] .cd-knob::after { background: #fff; }
+html[data-theme="light"] .cd-ch.locked .cd-knob { background: linear-gradient(180deg, #2fbf8f, #0b7d58); }
+html[data-theme="light"] :is(.cd-ch.locked, .cd-ch.up) .cd-state { color: var(--green-ink); }
+html[data-theme="light"] .cd-ch.muted .cd-chled { background: #e8b4b6; }
+html[data-theme="light"] .cd-ch.muted .cd-state { color: #c0353a; }
+html[data-theme="light"] .cd-btn.ghost { background: #fff; color: var(--text); border-color: #cdd2d8; }
+html[data-theme="light"] .cd-btn.ghost:hover { background: #f0f2f4; }
+html[data-theme="light"] .cd-more:hover { color: var(--green-ink); }
+html[data-theme="light"] .cd-toast { background: #fff; border-color: rgba(0,150,100,.45); box-shadow: 0 16px 40px -10px rgba(17,19,23,.3); }
+
+/* Timecode HUD */
+html[data-theme="light"] .tc-hud { background: rgba(255,255,255,.82); border-color: rgba(17,19,23,.1); box-shadow: 0 10px 30px -12px rgba(17,19,23,.25); }
+html[data-theme="light"] .tc-dot { background: #c9ced4; }
+html[data-theme="light"] .tc-cue { color: var(--green-ink); }
+
+/* Desks: light cards, the drawings sit on a soft studio light. */
+html[data-theme="light"] .desks figure { background: radial-gradient(circle at 50% 35%, #ffffff, #eceef1 72%); box-shadow: 0 1px 2px rgba(17,19,23,.05); }
+html[data-theme="light"] .desks .ds-name { border-color: #c9ced5; }
+
+/* Demo: the cue list is ours (light); the theatre stays a theatre. */
+html[data-theme="light"] .demo-list { background: #fff; box-shadow: 0 1px 2px rgba(17,19,23,.05); }
+html[data-theme="light"] .cue.standby { background: rgba(0,200,140,.10); box-shadow: inset 0 0 0 1px rgba(0,150,100,.5); }
+html[data-theme="light"] .cue.standby::after, html[data-theme="light"] .cue.running b { color: var(--green-ink); }
+html[data-theme="light"] .cue.running { color: var(--text); }
