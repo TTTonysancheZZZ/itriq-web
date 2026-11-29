@@ -5,15 +5,15 @@
 (function () {
   var KEY = "itriq.consent", LANG = "itriq.lang";
   function read() { try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; } }
-  function write(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); if (!c.prefs) localStorage.removeItem(LANG); } catch (e) {} }
+  function write(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); if (!c.prefs) { localStorage.removeItem(LANG); localStorage.removeItem("itriq.theme"); } } catch (e) {} }
   window.iTRIQPrefsAllowed = function () { var c = read(); return !!(c && c.prefs); };
   var es = function () { return document.documentElement.lang !== "en"; };
   var T = {
     title: ["Mesa de cookies", "Cookie desk"],
-    lead: ["Aquí no hay cookies de seguimiento. Solo lo imprescindible para que la web funcione y, si quieres, que recuerde tu idioma.",
-           "No tracking cookies here. Only what the site needs to work and, if you like, remembering your language."],
+    lead: ["Aquí no hay cookies de seguimiento. Solo lo imprescindible para que la web funcione y, si quieres, que recuerde tu idioma y si la prefieres en claro u oscuro.",
+           "No tracking cookies here. Only what the site needs to work and, if you like, remembering your language and light or dark mode."],
     ess: ["ESENCIALES", "ESSENTIAL"], essD: ["Que la web funcione y recuerde esta elección.", "Keep the site working and remember this choice."],
-    pre: ["PREFERENCIAS", "PREFERENCES"], preD: ["Recordar tu idioma la próxima vez.", "Remember your language next time."],
+    pre: ["PREFERENCIAS", "PREFERENCES"], preD: ["Recordar tu idioma y el modo claro u oscuro.", "Remember your language and light or dark mode."],
     sta: ["ESTADÍSTICAS", "STATISTICS"], staD: ["No usamos ninguna. Si algún día lo hacemos, te lo preguntaremos aquí.", "We use none. If we ever do, we'll ask you here."],
     lock: ["FIJO", "LOCKED"], mute: ["MUTE", "MUTE"], on: ["ON", "ON"], off: ["OFF", "OFF"],
     only: ["Solo esenciales", "Essentials only"], save: ["Guardar mezcla", "Save mix"], all: ["Aceptar", "Accept"],

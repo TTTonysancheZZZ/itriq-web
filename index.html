@@ -16,7 +16,8 @@
   <link rel="icon" type="image/png" href="/img/favicon-64.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <script>(function(h){h.classList.add("js");if(!location.hash&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))h.classList.add("intro")})(document.documentElement)</script>
-  <link rel="stylesheet" href="/styles.css?v=82">
+  <link rel="stylesheet" href="/styles.css?v=83">
+  <script src="/theme.js?v=1"></script>
 </head>
 <body>
   <div class="flares" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -27,13 +28,14 @@
     <a class="brand" href="/" aria-label="ITRIQ™"><img src="/img/wordmark.svg?v=2" alt="ITRIQ" width="119" height="36"><sup class="tm" aria-hidden="true">™</sup></a>
     <nav>
       <a href="#funciones" data-es="Funciones" data-en="Features">Funciones</a>
-      <a href="#pieles" data-es="Pieles" data-en="Skins">Pieles</a>
+      <a href="#interfaz" data-es="Interfaz" data-en="Interface">Interfaz</a>
       <a href="#modos" data-es="Modos" data-en="Modes">Modos</a>
       <a href="#programas" data-es="Programas" data-en="Programs">Programas</a>
       <a href="#presentaciones" data-es="Ponente" data-en="Speaker">Ponente</a>
       <a href="#mesas" data-es="Mesas" data-en="Desks">Mesas</a>
       <a href="#pruebalo" data-es="Pruébalo" data-en="Try it">Pruébalo</a>
       <a href="#descargar" class="nav-cta" data-es="BETA" data-en="BETA">BETA</a>
+      <button class="theme" type="button" aria-label="Cambiar a modo claro"><svg class="th-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="th-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.3 8.3 0 0 1 9.4 4a8.3 8.3 0 1 0 10.6 10.6z"/></svg></button>
       <button class="lang" type="button" aria-label="Idioma / Language">EN</button>
     </nav>
   </header>
@@ -90,7 +92,7 @@
     </section>
 
     <section class="shot" aria-label="ITRIQ">
-      <figure class="frame"><img src="/img/app-lista-2.jpg" data-src-en="/img/app-lista-2-en.jpg" data-alt-en="ITRIQ's cue list with the Rack skin: PLAY, the standby cue, what's playing, the transport keys and the inspector" alt="La lista de cues de ITRIQ con el aspecto Rack: PLAY, el cue en espera, lo que suena, las teclas de transporte y el inspector" width="2000" height="1250"></figure>
+      <figure class="frame"><img src="/img/app-lista-2.jpg" data-src-en="/img/app-lista-2-en.jpg" data-alt-en="ITRIQ's cue list with the Rack interface: PLAY, the standby cue, what's playing, the transport keys and the inspector" alt="La lista de cues de ITRIQ con el aspecto Rack: PLAY, el cue en espera, lo que suena, las teclas de transporte y el inspector" width="2000" height="1250"></figure>
     </section>
 
     <section class="why" aria-label="ITRIQ">
@@ -233,14 +235,14 @@
       </div>
     </section>
 
-    <section id="pieles" class="section skins" data-cue="Pieles">
+    <section id="interfaz" class="section skins" data-cue="Interfaz">
       <p class="eyebrow green" data-es="TU CABINA, A TU GUSTO" data-en="YOUR BOOTH, YOUR WAY">TU CABINA, A TU GUSTO</p>
-      <h2 data-es="Tres pieles. De día o de noche." data-en="Three skins. Day or night.">Tres pieles. De día o de noche.</h2>
-      <p class="section-lead" data-es="Una piel cambia cómo se ve ITRIQ, nunca lo que hace: el show, los atajos y los colores de tus cues son los mismos. Elige la que mejor encaje con tu cabina, en claro para el ensayo de día o en oscuro para el show."
-         data-en="A skin changes how ITRIQ looks, never what it does: the show, the shortcuts and your cue colours stay the same. Pick the one that suits your booth, light for daytime rehearsals or dark for the show.">
-        Una piel cambia cómo se ve ITRIQ, nunca lo que hace: el show, los atajos y los colores de tus cues son los mismos. Elige la que mejor encaje con tu cabina, en claro para el ensayo de día o en oscuro para el show.</p>
+      <h2 data-es="Tres interfaces. De día o de noche." data-en="Three interfaces. Day or night.">Tres interfaces. De día o de noche.</h2>
+      <p class="section-lead" data-es="Una interfaz cambia cómo se ve ITRIQ, nunca lo que hace: el show, los atajos y los colores de tus cues son los mismos. Elige la que mejor encaje con tu cabina, en claro para el ensayo de día o en oscuro para el show."
+         data-en="An interface changes how ITRIQ looks, never what it does: the show, the shortcuts and your cue colours stay the same. Pick the one that suits your booth, light for daytime rehearsals or dark for the show.">
+        Una interfaz cambia cómo se ve ITRIQ, nunca lo que hace: el show, los atajos y los colores de tus cues son los mismos. Elige la que mejor encaje con tu cabina, en claro para el ensayo de día o en oscuro para el show.</p>
       <div class="skin-ctl">
-        <div class="skin-pick" role="radiogroup" aria-label="Piel">
+        <div class="skin-pick" role="radiogroup" aria-label="Interfaz">
           <button role="radio" aria-checked="true" data-skin="studio">Studio</button>
           <button role="radio" aria-checked="false" data-skin="focus">Focus</button>
           <button role="radio" aria-checked="false" data-skin="rack">Rack</button>
@@ -256,16 +258,16 @@
         <p class="skin-cap" data-skin="rack"><b>Rack</b> · <span data-es="Como un rack de verdad: orejas y tornillos, teclas iluminadas, VU analógico y pantallas LCD. En claro, aluminio plateado y teclas de marfil. Con el modo vintage, arañazos, polvo y teclas que se gastan con el uso." data-en="Like a real rack: ears and screws, lit keys, an analogue VU and LCD screens. In light, silver aluminium and ivory keys. With vintage mode, scratches, dust and keys that wear with use.">Como un rack de verdad: orejas y tornillos, teclas iluminadas, VU analógico y pantallas LCD. En claro, aluminio plateado y teclas de marfil. Con el modo vintage, arañazos, polvo y teclas que se gastan con el uso.</span></p>
       </div>
       <div class="skin-view frame">
-        <img class="on" data-key="studio-dark" src="/img/piel-studio-oscuro.jpg" data-src-en="/img/piel-studio-oscuro-en.jpg" data-alt-en="ITRIQ with the Studio skin, dark" alt="ITRIQ con la piel Studio en oscuro" width="2000" height="1250" loading="lazy">
-        <img data-key="studio-light" src="/img/piel-studio-claro.jpg" data-src-en="/img/piel-studio-claro-en.jpg" data-alt-en="ITRIQ with the Studio skin, light" alt="ITRIQ con la piel Studio en claro" width="2000" height="1250" loading="lazy">
-        <img data-key="focus-dark" src="/img/piel-focus-oscuro.jpg" data-src-en="/img/piel-focus-oscuro-en.jpg" data-alt-en="ITRIQ with the Focus skin, dark" alt="ITRIQ con la piel Focus en oscuro" width="2000" height="1250" loading="lazy">
-        <img data-key="focus-light" src="/img/piel-focus-claro.jpg" data-src-en="/img/piel-focus-claro-en.jpg" data-alt-en="ITRIQ with the Focus skin, light" alt="ITRIQ con la piel Focus en claro" width="2000" height="1250" loading="lazy">
-        <img data-key="rack-dark" src="/img/piel-rack-oscuro.jpg" data-src-en="/img/piel-rack-oscuro-en.jpg" data-alt-en="ITRIQ with the Rack skin, dark" alt="ITRIQ con la piel Rack en oscuro" width="2000" height="1250" loading="lazy">
-        <img data-key="rack-light" src="/img/piel-rack-claro.jpg" data-src-en="/img/piel-rack-claro-en.jpg" data-alt-en="ITRIQ with the Rack skin, light: silver aluminium and ivory keys" alt="ITRIQ con la piel Rack en claro, aluminio plateado y teclas de marfil" width="2000" height="1250" loading="lazy">
+        <img class="on" data-key="studio-dark" src="/img/piel-studio-oscuro.jpg" data-src-en="/img/piel-studio-oscuro-en.jpg" data-alt-en="ITRIQ with the Studio interface, dark" alt="ITRIQ con la interfaz Studio en oscuro" width="2000" height="1250" loading="lazy">
+        <img data-key="studio-light" src="/img/piel-studio-claro.jpg" data-src-en="/img/piel-studio-claro-en.jpg" data-alt-en="ITRIQ with the Studio interface, light" alt="ITRIQ con la interfaz Studio en claro" width="2000" height="1250" loading="lazy">
+        <img data-key="focus-dark" src="/img/piel-focus-oscuro.jpg" data-src-en="/img/piel-focus-oscuro-en.jpg" data-alt-en="ITRIQ with the Focus interface, dark" alt="ITRIQ con la interfaz Focus en oscuro" width="2000" height="1250" loading="lazy">
+        <img data-key="focus-light" src="/img/piel-focus-claro.jpg" data-src-en="/img/piel-focus-claro-en.jpg" data-alt-en="ITRIQ with the Focus interface, light" alt="ITRIQ con la interfaz Focus en claro" width="2000" height="1250" loading="lazy">
+        <img data-key="rack-dark" src="/img/piel-rack-oscuro.jpg" data-src-en="/img/piel-rack-oscuro-en.jpg" data-alt-en="ITRIQ with the Rack interface, dark" alt="ITRIQ con la interfaz Rack en oscuro" width="2000" height="1250" loading="lazy">
+        <img data-key="rack-light" src="/img/piel-rack-claro.jpg" data-src-en="/img/piel-rack-claro-en.jpg" data-alt-en="ITRIQ with the Rack interface, light: silver aluminium and ivory keys" alt="ITRIQ con la interfaz Rack en claro, aluminio plateado y teclas de marfil" width="2000" height="1250" loading="lazy">
       </div>
-      <p class="fine skin-more" data-es="Los editores siguen la piel y el aspecto, también en claro. Y para la cabina a oscuras, el modo noche automático va calentando los colores a medida que avanza la noche, como Night Shift, sin tocar nunca las salidas de vídeo."
-         data-en="The editors follow the skin and appearance too, light included. And for a dark booth, automatic night mode warms the colours as the night goes on, like Night Shift, never touching the video outputs.">
-         Los editores siguen la piel y el aspecto, también en claro. Y para la cabina a oscuras, el modo noche automático va calentando los colores a medida que avanza la noche, como Night Shift, sin tocar nunca las salidas de vídeo.</p>
+      <p class="fine skin-more" data-es="Los editores siguen la interfaz y el aspecto, también en claro. Y para la cabina a oscuras, el modo noche automático va calentando los colores a medida que avanza la noche, como Night Shift, sin tocar nunca las salidas de vídeo."
+         data-en="The editors follow the interface and appearance too, light included. And for a dark booth, automatic night mode warms the colours as the night goes on, like Night Shift, never touching the video outputs.">
+         Los editores siguen la interfaz y el aspecto, también en claro. Y para la cabina a oscuras, el modo noche automático va calentando los colores a medida que avanza la noche, como Night Shift, sin tocar nunca las salidas de vídeo.</p>
       <div class="skin-duo">
         <figure class="frame"><img src="/img/dentro-multibanda-claro.jpg" data-src-en="/img/dentro-multibanda-claro-en.jpg" data-alt-en="ITRIQ's multiband compressor, light appearance" alt="Compresor multibanda de ITRIQ en aspecto claro" width="2000" height="1355" loading="lazy"></figure>
         <figure class="frame"><img src="/img/dentro-compresor-claro.jpg" data-src-en="/img/dentro-compresor-claro-en.jpg" data-alt-en="ITRIQ's compressor, light appearance, with the reduction in red" alt="Compresor de ITRIQ en aspecto claro, con la reducción en rojo" width="2000" height="1355" loading="lazy"></figure>
@@ -600,11 +602,11 @@
     </div>
   </footer>
 
-  <script src="/consent.js?v=41"></script>
+  <script src="/consent.js?v=42"></script>
   <script src="/particles.js?v=78"></script>
   <script src="/main.js?v=65"></script>
   <script src="/demo.js?v=41"></script>
-  <script src="/story.js?v=80"></script>
+  <script src="/story.js?v=81"></script>
   <script src="/wave.js?v=1"></script>
 </body>
 </html>

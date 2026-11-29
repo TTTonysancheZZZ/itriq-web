@@ -129,7 +129,7 @@
   var es = function () { return document.documentElement.lang !== "en"; };
   var EN = { "Funciones": "Features", "Modos": "Modes", "Cómo funciona": "How it works", "Presentaciones": "Presentations", "Mesas": "Desks",
              "Pruébalo": "Try it", "Descargar": "Download", "Contacto": "Contact",
-             "Por dentro": "Inside", "Pieles": "Skins", "Programas": "Programs", "Preguntas": "FAQ" };
+             "Por dentro": "Inside", "Interfaz": "Interface", "Programas": "Programs", "Preguntas": "FAQ" };
   // Every section that is a "cue" gets its row: CUE nn · NAME ─────── timecode · STANDBY → GO → EN CURSO.
   var secs = Array.prototype.slice.call(document.querySelectorAll("main > section[data-cue]")).filter(function (s) {
     return !s.classList.contains("hero") && !s.classList.contains("name-strip");
@@ -266,9 +266,9 @@
   show(0);
 })();
 
-// ── Pieles: pick a skin and light or dark; the picture changes with a cross-fade (arrows move within each group).
+// ── Interfaz: pick a skin and light or dark; the picture changes with a cross-fade (arrows move within each group).
 (function () {
-  var sec = document.getElementById("pieles"); if (!sec) return;
+  var sec = document.getElementById("interfaz"); if (!sec) return;
   var skin = "studio", look = "dark";
   var skins = Array.prototype.slice.call(sec.querySelectorAll(".skin-pick [role=radio]"));
   var looks = Array.prototype.slice.call(sec.querySelectorAll(".skin-mode [role=radio]"));

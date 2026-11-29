@@ -13,7 +13,8 @@
   <link rel="icon" type="image/png" href="/img/favicon-64.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="/styles.css?v=82">
+  <link rel="stylesheet" href="/styles.css?v=83">
+  <script src="/theme.js?v=1"></script>
 </head>
 <body>
   <div class="flares" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -22,6 +23,7 @@
     <nav>
       <a href="/#inicio" data-es="Inicio" data-en="Home">Inicio</a>
       <a href="/cookies.html" data-es="Cookies" data-en="Cookies">Cookies</a>
+      <button class="theme" type="button" aria-label="Cambiar a modo claro"><svg class="th-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="th-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.3 8.3 0 0 1 9.4 4a8.3 8.3 0 1 0 10.6 10.6z"/></svg></button>
       <button class="lang" type="button" aria-label="Idioma / Language">EN</button>
     </nav>
   </header>
@@ -85,13 +87,13 @@
             <p><strong>Cuando visitas la web.</strong> itriq.app se aloja en <strong>GitHub Pages</strong>. Al servir la página, GitHub procesa datos técnicos inevitables: tu dirección IP, el navegador, la página pedida y la hora. No los usamos para identificarte ni para crear perfiles. La web no carga fuentes, analítica ni scripts de terceros.</p>
             <p><strong>Cuando descargas ITRIQ.</strong> Los instaladores se sirven desde <strong>Cloudflare R2</strong> (descargas.itriq.app) y, como copia, desde <strong>GitHub Releases</strong>. Esos servidores ven tu IP, el navegador y el archivo pedido.</p>
             <p><strong>Cuando nos escribes</strong> (contacto o «Pedir la BETA»): tu correo, tu nombre si lo das y lo que nos cuentes, solo para responderte y, si lo pides, enviarte la beta y sus novedades.</p>
-            <p><strong>Lo que guarda tu navegador.</strong> Tu elección de cookies y, si lo permites, tu idioma. Se queda en tu dispositivo; lo explicamos en la <a href="/cookies.html">política de cookies</a>.</p>
+            <p><strong>Lo que guarda tu navegador.</strong> Tu elección de cookies y, si lo permites, tu idioma y el modo claro u oscuro. Se queda en tu dispositivo; lo explicamos en la <a href="/cookies.html">política de cookies</a>.</p>
           </div>
           <div class="l-en">
             <p><strong>When you visit the site.</strong> itriq.app is hosted on <strong>GitHub Pages</strong>. To serve the page, GitHub processes the technical data it can't avoid: your IP address, browser, page requested and time. We don't use it to identify you or build profiles. The site loads no third-party fonts, analytics or scripts.</p>
             <p><strong>When you download ITRIQ.</strong> Installers are served from <strong>Cloudflare R2</strong> (descargas.itriq.app) and, as a mirror, from <strong>GitHub Releases</strong>. Those servers see your IP, browser and the file requested.</p>
             <p><strong>When you write to us</strong> (contact or "Request the BETA"): your email, your name if you give it and whatever you tell us, only to reply and, if you ask, to send you the beta and its news.</p>
-            <p><strong>What your browser keeps.</strong> Your cookie choice and, if you allow it, your language. It stays on your device; see the <a href="/cookies.html">cookie policy</a>.</p>
+            <p><strong>What your browser keeps.</strong> Your cookie choice and, if you allow it, your language and light or dark mode. It stays on your device; see the <a href="/cookies.html">cookie policy</a>.</p>
           </div>
         </section>
 
@@ -190,7 +192,7 @@
               <li>Responder a tus mensajes y enviarte la beta: <strong>tu consentimiento</strong> y, si hay relación, las <strong>medidas precontractuales</strong> que pides (art. 6.1.a y 6.1.b).</li>
               <li>La prueba, la activación y la comprobación de la licencia, y la venta: la <strong>ejecución del contrato</strong> de licencia (art. 6.1.b).</li>
               <li>Los informes de copias modificadas: nuestro <strong>interés legítimo</strong> en proteger el software y nuestros derechos, y en formular, ejercer o defender reclamaciones (art. 6.1.f), además del cumplimiento del contrato de licencia.</li>
-              <li>Recordar tu idioma: <strong>tu consentimiento</strong>, que puedes retirar cuando quieras en la mesa de cookies.</li>
+              <li>Recordar tu idioma y el modo claro u oscuro: <strong>tu consentimiento</strong>, que puedes retirar cuando quieras en la mesa de cookies.</li>
             </ul>
           </div>
           <div class="l-en">
@@ -199,7 +201,7 @@
               <li>Replying to you and sending the beta: <strong>your consent</strong> and, where relevant, the <strong>pre-contract steps</strong> you ask for (Art. 6(1)(a) and (b)).</li>
               <li>The trial, licence activation and checks, and the sale: <strong>performance of the licence contract</strong> (Art. 6(1)(b)).</li>
               <li>Modified-copy reports: our <strong>legitimate interest</strong> in protecting the software and our rights, and in establishing, exercising or defending legal claims (Art. 6(1)(f)), together with the licence contract.</li>
-              <li>Remembering your language: <strong>your consent</strong>, which you can withdraw any time in the cookie desk.</li>
+              <li>Remembering your language and light or dark mode: <strong>your consent</strong>, which you can withdraw any time in the cookie desk.</li>
             </ul>
           </div>
         </section>
@@ -296,9 +298,9 @@
     </nav>
   </footer>
 
-  <script src="/consent.js?v=41"></script>
+  <script src="/consent.js?v=42"></script>
   <script src="/main.js?v=65"></script>
   <script src="/legal.js?v=41"></script>
-  <script src="/story.js?v=41"></script>
+  <script src="/story.js?v=81"></script>
 </body>
 </html>
