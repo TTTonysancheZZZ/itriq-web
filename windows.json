@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "url": "https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe",
-  "notes": "En DIRECTO, lo que suena en verde y lo siguiente en naranja; cuentas atrás de marcadores con 3-2-1; un clic mueve la canción; tempo VARIABLE y LIBRE con compases; marcadores que lanzan cues; PROBAR y LANZAR AHORA."
+  "notes": "Notas en DIRECTO encima de la onda; el LTC que suena no se lo quita una tecla ni un mando; Pausar un cue del timeline pausa el timeline; arreglado: los cues con Panorámica «Dibujo» no arrancaban."
 }
