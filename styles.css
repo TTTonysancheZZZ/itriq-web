@@ -974,6 +974,7 @@ html:not(.intro) .hero > .hint { display: none; }
 .dl-warn summary::before { content: "+ "; color: var(--green); }
 .dl-warn[open] summary::before { content: "− "; }
 .dl-warn p { margin: 10px 0 0; line-height: 1.5; }
+.dl-sha .sha { display: block; margin: 10px 0 0; font: 600 11px/1.55 var(--mono); letter-spacing: .02em; color: var(--text); word-break: break-all; -webkit-user-select: all; user-select: all; }
 .dl-note { margin: 18px auto 0; max-width: 560px; color: var(--orange); font-size: 14px; }
 @media (max-width: 760px) { .dl-cards { grid-template-columns: 1fr; } .dl-card { padding: 22px 18px 20px; } }
 @media (prefers-reduced-motion: reduce) { .dl-card, .dl-card:hover { transition: none; transform: none; } }

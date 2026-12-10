@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-suxgBCRc/htLE4fHjE2dAL8RX7MsDfSBrDXIx0lKGHY=' https://cdn.paddle.com https://*.paddle.com; style-src 'self' 'unsafe-inline' https://*.paddle.com; img-src 'self' data: https://*.paddle.com; font-src 'self' https://*.paddle.com; connect-src 'self' https://*.paddle.com; frame-src https://*.paddle.com; child-src https://*.paddle.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-suxgBCRc/htLE4fHjE2dAL8RX7MsDfSBrDXIx0lKGHY=' https://cdn.paddle.com; style-src 'self' 'unsafe-inline' https://*.paddle.com; img-src 'self' data: https://*.paddle.com; font-src 'self' https://*.paddle.com; connect-src 'self' https://*.paddle.com; frame-src https://*.paddle.com; child-src https://*.paddle.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>ITRIQ — Professional Show Control</title>
   <meta name="description" content="ITRIQ: control de show profesional para Mac y Windows. Audio, vídeo, timecode, mesas de mezclas, presentaciones, Resolume, vMix, Teams y Zoom, y la pantalla del ponente. Un solo sistema. Cada cue.">
@@ -12,12 +12,11 @@
   <meta property="og:image" content="https://itriq.app/img/og.png">
   <meta property="og:url" content="https://itriq.app">
   <meta name="theme-color" content="#000000">
-  <!-- Mientras no esté registrada la marca: fuera de los buscadores (quitar al publicar). -->
   <link rel="icon" type="image/png" href="/img/favicon-64.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <script>(function(h){h.classList.add("js")})(document.documentElement)</script>
-  <link rel="stylesheet" href="/styles.css?v=88">
-  <script src="/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/styles.css?v=89">
+  <script src="/theme.js?v=2"></script>
   <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 </head>
 <body>
@@ -527,8 +526,11 @@
             <li data-es="Apple Silicon o Intel" data-en="Apple Silicon or Intel">Apple Silicon o Intel</li>
             <li data-es="Firmada y notarizada por Apple" data-en="Signed and notarized by Apple">Firmada y notarizada por Apple</li>
           </ul>
-          <a class="btn dl-btn ghost" href="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build24/ITRIQ-latest.dmg" download><span data-es="Descargar para Mac" data-en="Download for Mac" data-mine-es="Descargar para tu Mac" data-mine-en="Download for your Mac">Descargar para Mac</span></a>
+          <a class="btn dl-btn ghost" href="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.3.0/ITRIQ-latest.dmg" download><span data-es="Descargar para Mac" data-en="Download for Mac" data-mine-es="Descargar para tu Mac" data-mine-en="Download for your Mac">Descargar para Mac</span></a>
           <p class="dl-file">ITRIQ-latest.dmg</p>
+          <details class="dl-warn dl-sha"><summary><span data-es="Comprobar la descarga (SHA-256)" data-en="Verify the download (SHA-256)">Comprobar la descarga (SHA-256)</span></summary>
+            <code class="sha">42da1b51b6533700bdacb0439865567fb86e8efdc0c74e5dddb84e4dff5e9a44</code>
+            <p data-es="En el Terminal: shasum -a 256 ITRIQ-latest.dmg. Tiene que salir exactamente esta cifra." data-en="In Terminal: shasum -a 256 ITRIQ-latest.dmg. It must print exactly this value.">En el Terminal: shasum -a 256 ITRIQ-latest.dmg. Tiene que salir exactamente esta cifra.</p></details>
         </article>
         <article class="dl-card" data-os="win">
           <div class="dl-head"><svg class="dl-glyph" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="28" rx="1.5"/><path d="M24 8v28M6 22h36M18 42h12M24 36v6"/></svg><div><h3>Windows</h3><p class="dl-ver">BETA 2 · 2.3.0</p></div><span class="dl-badge" data-es="TU SISTEMA" data-en="YOUR SYSTEM">TU SISTEMA</span></div>
@@ -537,8 +539,11 @@
             <li data-es="Instalador .exe" data-en=".exe installer">Instalador .exe</li>
             <li data-es="El mismo código de licencia que en Mac" data-en="The same licence code as on the Mac">El mismo código de licencia que en Mac</li>
           </ul>
-          <a class="btn dl-btn ghost" href="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe" download><span data-es="Descargar para Windows" data-en="Download for Windows" data-mine-es="Descargar para tu PC" data-mine-en="Download for your PC">Descargar para Windows</span></a>
+          <a class="btn dl-btn ghost" href="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.3.0/ITRIQ-Windows-latest.exe" download><span data-es="Descargar para Windows" data-en="Download for Windows" data-mine-es="Descargar para tu PC" data-mine-en="Download for your PC">Descargar para Windows</span></a>
           <p class="dl-file">ITRIQ-Windows-latest.exe</p>
+          <details class="dl-warn dl-sha"><summary><span data-es="Comprobar la descarga (SHA-256)" data-en="Verify the download (SHA-256)">Comprobar la descarga (SHA-256)</span></summary>
+            <code class="sha">fcade52731655e288b8262435ee8c5446183d5ef739634b3a7b473c81bd67630</code>
+            <p data-es="En PowerShell: Get-FileHash ITRIQ-Windows-latest.exe. Tiene que salir esta cifra (da igual mayúsculas o minúsculas)." data-en="In PowerShell: Get-FileHash ITRIQ-Windows-latest.exe. It must print this value (upper or lower case doesn't matter).">En PowerShell: Get-FileHash ITRIQ-Windows-latest.exe. Tiene que salir esta cifra (da igual mayúsculas o minúsculas).</p></details>
           <details class="dl-warn"><summary><span data-es="¿Windows avisa al instalar?" data-en="Does Windows warn when installing?">¿Windows avisa al instalar?</span></summary>
             <p data-es="El instalador aún no lleva firma de Microsoft: si Windows avisa («Windows protegió su PC»), pulsa «Más información» y «Ejecutar de todos modos»." data-en="The installer is not signed by Microsoft yet: if Windows warns («Windows protected your PC»), click «More info» and «Run anyway».">El instalador aún no lleva firma de Microsoft: si Windows avisa («Windows protegió su PC»), pulsa «Más información» y «Ejecutar de todos modos».</p></details>
         </article>

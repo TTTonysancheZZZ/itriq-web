@@ -1,3 +1,9 @@
+// Contra el encuadre: GitHub Pages no deja enviar frame-ancestors ni X-Frame-Options, y en <meta> no valen.
+// Si otra web mete esta página en un marco, la página no se enseña.
+(function () {
+  try { if (window.top === window.self || window.top.location.origin === window.location.origin) return; } catch (e) {}
+  document.documentElement.style.display = "none";
+})();
 // Claro / oscuro. Sin elegir, sigue al sistema (y cambia con él); el botón del menú fija uno (se recuerda solo si
 // el visitante aceptó las preferencias en el aviso de cookies, como el idioma).
 (function () {
