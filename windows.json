@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "url": "https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe",
-  "notes": "Notas en DIRECTO encima de la onda; el LTC que suena no se lo quita una tecla ni un mando; Pausar un cue del timeline pausa el timeline; arreglado: los cues con Panorámica «Dibujo» no arrancaban."
+  "notes": "PRUÉBALA con tu show antes de usarla en un evento. Cambia en shows ya hechos: «Detener», «Pausar», «Iniciar»… y las carpetas con Auto-seguir ahora lanzan lo siguiente al acabar; PLAY sobre una carpeta que suena ya no la relanza (Mayús+Espacio sí). Además: listas, carpetas y fundidos como en el Mac, conversión de vídeo propia y más segura, e instalador más pequeño. Spotify sigue en pruebas."
 }
