@@ -1,5 +1,5 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "url": "https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe",
-  "notes": "PRUÉBALA con tu show antes de usarla en un evento. Cambia en shows ya hechos: «Detener», «Pausar», «Iniciar»… y las carpetas con Auto-seguir ahora lanzan lo siguiente al acabar; PLAY sobre una carpeta que suena ya no la relanza (Mayús+Espacio sí). Además: listas, carpetas y fundidos como en el Mac, conversión de vídeo propia y más segura, e instalador más pequeño. Spotify sigue en pruebas."
+  "notes": "PRUÉBALA con tu show antes de usarla en un evento. LTC y Art-Net: el cambio de canción ya no pierde cuadros ni puede quedarse sin LTC tras un hueco muy corto. Cambia de sitio: los botones de lanzar ya no están en el inspector («Probar» sigue en Ctrl+Intro). Además: pestañas en el VISUALIZADOR, barra de añadir con nombres, Ajustes con buscador, doble clic para devolver un control a su valor y avisos de «No molestar» y de sonido compartido. El modo VÍDEO nuevo, las mesas virtuales y el ROUTING son solo del Mac. Spotify sigue en pruebas."
 }
