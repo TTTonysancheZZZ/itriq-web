@@ -1,24 +1,28 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>ITRIQ</title>
         <item>
             <title>BETA 2</title>
-            <pubDate>Mon, 14 Dec 2026 14:32:00 +0100</pubDate>
+            <pubDate>Mon, 14 Dec 2026 15:51:20 +0100</pubDate>
             <link>https://itriq.app</link>
-            <sparkle:version>187</sparkle:version>
+            <sparkle:version>188</sparkle:version>
             <sparkle:shortVersionString>BETA 2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.5.0/ITRIQ-BETA2-build28.dmg" length="60585515" type="application/octet-stream" sparkle:edSignature="GjsrcWbFtimeDpNMBYm4qZP/zdDvB4bqpIDwqUi4zTGcAArDffHZZrBJHjFta4tLtL4RSPQt9XdKJ9eckuMfCg=="></enclosure>
+            <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build29/ITRIQ-BETA2-build29.dmg" length="60562779" type="application/octet-stream" sparkle:edSignature="oeOfH9cOi2nfv9QjZE+FxK7qMwv+GV1+XsDI1qfLMUWQvn8UTj5xhLjgJQAbVSfbDT1JScbKZh+G4zapkaTnAg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.5.0/ITRIQ187-186.delta" sparkle:deltaFrom="186" length="8630858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uYwGR1TAAIF5MA641UiHFaSihsazWZdQhh3vo4xEa6yw4gyj582D7AII21thzB4TSEyo8R+dHxEnmQf3zGRhCQ=="></enclosure>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.5.0/ITRIQ187-185.delta" sparkle:deltaFrom="185" length="8822246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="no1slX4iTtTfYeCK9LX88jWkHkzdg67XoAngWrCTsl/xigXaUAtWBmXuNZYioQgbqSL81BTm1HRVzf0o44SZBw=="></enclosure>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.5.0/ITRIQ187-184.delta" sparkle:deltaFrom="184" length="12868886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K/zaYQNVpcEplENDoeacPIa42UNxavTqHw8k3kRBUNmB7Ue1+hb+zlYnYTkEAMT4vPhqmA4W/OQEz3dvCg8HCw=="></enclosure>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build29/ITRIQ188-187.delta" sparkle:deltaFrom="187" length="4710034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kiToytcjXUYAG9nfjNdbmTmVsuCyO0lO7rBwGPqfGMPfx6RsfbiR/m8r09pjNV/ZemMiB5sBDf7gRTCVRH14Cg=="/>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build29/ITRIQ188-186.delta" sparkle:deltaFrom="186" length="8741914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="L/mIYbxYzVl1Wy2yI6g6aNjTdt2ye4Wfzh6DnwwTFzNDBMkv6me2mCPJOWZ2yrhHpExJ16MkBd/rqG7Ib+O9Dg=="/>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build29/ITRIQ188-185.delta" sparkle:deltaFrom="185" length="8930222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ROvCrffpX3VoD89K2sVT6dijDoiyfIE/1Qw5Q5Hhu5pgEWwOA1E6G8vJeRjUIuhsjGdj+x5IDk3SLZD5bK77Ag=="/>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build29/ITRIQ188-184.delta" sparkle:deltaFrom="184" length="12930666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X3mrnm6wtsZvv+WyQp8VW1dzYXfj/3iCo2FuFt9ot7OzTvm8i5Io9UrTYLp+g6hdyC4PyzzU2Tb8FOCg9AaoAw=="/>
             </sparkle:deltas>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: fnI50s3hk7bPaPz8HJfNzO01PWXgCQWrPdGQXnwqD48vjsPr+0IkkfCwT+2SaiuwvEgGBZEAudqXD4Q22MtfBQ==
-length: 2449
+</rss>
+<!-- sparkle-signatures:
+edSignature: 0fTHSb5V6hBIc7fNZjEQpnvvK/soRfWt1arEWBa0qibmEIEetBN9Nh+dRxJsqupsGLKDEa6uY1/IjwFt161KCg==
+length: 2850
 -->
