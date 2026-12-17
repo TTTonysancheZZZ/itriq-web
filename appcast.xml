@@ -1,26 +1,29 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>ITRIQ</title>
         <item>
             <title>BETA 2</title>
-            <pubDate>Tue, 15 Dec 2026 08:03:42 +0100</pubDate>
+            <pubDate>Thu, 17 Dec 2026 22:22:18 +0100</pubDate>
             <link>https://itriq.app</link>
-            <sparkle:version>190</sparkle:version>
+            <sparkle:version>191</sparkle:version>
             <sparkle:shortVersionString>BETA 2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build31/ITRIQ-BETA2-build31.dmg" length="60717894" type="application/octet-stream" sparkle:edSignature="2vRQxv05QlKw5b3iI8Am4EiCuPpwlSFrIqQDtuV20zEsT1JNkgQhrIQoP2kHnaLhlS74AnDuMRvWMJq6HBiCCw=="></enclosure>
+            <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.7.0/ITRIQ-BETA2-build32.dmg" length="61048404" type="application/octet-stream" sparkle:edSignature="VWNYtpWmPTq5E6qnRZVtKnG14o1sKtWL6AE6H/m1boyEsuKNn8NZamI7jv+3Kk+B6q9lYppMSY4U/8AcakdjDQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build31/ITRIQ190-189.delta" sparkle:deltaFrom="189" length="5157874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="edz/k9j8Qq5fmtHAiUd1s8Ot74p9DVChunaJQjUZ0dNqh2+pAR2ju8BLPXU+mT4riMK2DCChr6u8nQED3BhICw=="></enclosure>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build31/ITRIQ190-188.delta" sparkle:deltaFrom="188" length="5969138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EfBPrtXHCaNG3igqlWpR4SzxsdzImP+Uo9ggjDC45QxFVNJFGqj7aC/yP/d3mMrqdycNImzcbA2h53DJghzPBg=="></enclosure>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build31/ITRIQ190-187.delta" sparkle:deltaFrom="187" length="6160194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ev8mSbxtc9SpotEYo6mSH5K8teIdlYYKqoGCahu2ed1BpGlxsajx+83qub+2esj/499bKsVRvMnOl3AWfMBSBA=="></enclosure>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build31/ITRIQ190-186.delta" sparkle:deltaFrom="186" length="9420302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pN8zPOH47EZT39uE231Cr2u8BFtA0wzwE8nsmtT6Jh3dbYaikDaxDCJFqXy1yfKWjh1d3uuTdNFrSxwjnf54Aw=="></enclosure>
-                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/mac-build31/ITRIQ190-184.delta" sparkle:deltaFrom="184" length="13500374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KkesGhjnRjaY4f3kGmnSEYhoZn1Ph8s8VtOMshypcEltQobDTvDMaJp+ip9ajybjfVyKffsxKlQD4HUru6+iCg=="></enclosure>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.7.0/ITRIQ191-190.delta" sparkle:deltaFrom="190" length="7089162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wuRB1rL7hEizMECBZVFIxzQ1cvZGl770HQHYjyapzmUvpkO/FDEpI+njIxYpdxuQIkmZb/0U2wutGlb7/s4xAA=="/>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.7.0/ITRIQ191-189.delta" sparkle:deltaFrom="189" length="7572594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SQaE6UnRUarWYROjytuk1ROhDJFbWaMulfRyYzX9C4jmD1ghKwANUAUmIUJmmli/LgB+3bMfPTvmVk3ZDDM6DA=="/>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.7.0/ITRIQ191-188.delta" sparkle:deltaFrom="188" length="7936150" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9/QGD4FHROjezTrpPLocVtNx5v9iGzt9nNBr+BbfDpMuec7eCMpJB1ebqjK45kKVsWgco6svfc0lisXGvJ4RCg=="/>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.7.0/ITRIQ191-187.delta" sparkle:deltaFrom="187" length="8135354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="D/GKvVLGPH6IGFmk2ARcOuPuyzTDJ5Ie3OuG0Mxc6FFt8NF4pk4YysK3kEgyMRYvOCQ6lA3TekGgGUzl7KNLAg=="/>
+                <enclosure url="https://github.com/TTTonysancheZZZ/itriq-descargas/releases/download/v2.7.0/ITRIQ191-186.delta" sparkle:deltaFrom="186" length="10890850" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Dc/x0GHN5LyjkdKDUchWgcgrDeV6ZRPBMTFTWLTdzigZt6KpTx5ou7mQqD2Em45QBTR6QZ5dMyaYGlBoSG+YAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: tKi5WfpJ6nlFWHpmxqlntmhVljf+By02jMRpAE5oSeQOwS8u+8OYIvMg2Z4DJH9QDA+WjNgmJkpxpq6cdWyEAA==
-length: 3335
+</rss>
+<!-- sparkle-signatures:
+edSignature: LeSwsoNo1m/XyG9xFPgAGG4Pmpbj0PNZqfAF/N23OD6IzQ8pQNOKORBvrMkgCyUsZjXWMcm5xSmjnhOx35tfBw==
+length: 3242
 -->

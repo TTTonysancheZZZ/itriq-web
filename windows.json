@@ -1,5 +1,5 @@
 {
-  "version": "2.6.0",
+  "version": "2.7.0",
   "url": "https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe",
-  "notes": "PRUÉBALA con tu show antes de usarla en un evento. Arreglado el envío de OSC de los cues Control: llega a localhost y a nombres .local y admite textos con espacios. «Mensaje OSC» está en el menú de añadir, Bitfocus Companion viene listo y cada programa OSC tiene «Probar». Mesas X32, M32, WING y Yamaha: una escena ya no adelanta a un «quitar mute» escrito antes, que podía dejar abierto un micro que la escena cerraba. Las mesas nuevas (XR12, XR18, MR12, MR18, Avantis y dLive), el modo VÍDEO nuevo, las mesas virtuales y el ROUTING son solo del Mac. Spotify sigue en pruebas."
+  "notes": "PRUÉBALA con tu show antes de usarla en un evento. Arreglado: un show con cues o listas repetidos ya no salta a la fila equivocada al pulsar PLAY, y guardar es más seguro (copia antes de reemplazar; guardar durante PLAY y al cerrar ya no se pisan). Un FADE IN con auto-continuar al mismo cue suena con una sola voz; timeline y botonera más ágiles. Mesas: «BUSCAR MESA» en cada mesa, y Yamaha DM5 y DM7 fuera de BETA (la DM5 probada con una mesa real), con EQ, filtros, grupos de mute, ST B y escenas con el número de la pantalla de la mesa. Las cues Network de QLab se importan como «Mensaje OSC», y el aviso de actualización ya no se queda tapado. Las mesas XR, MR, Avantis y dLive, el modo VÍDEO nuevo, las mesas virtuales y el ROUTING siguen siendo solo del Mac. Spotify sigue en pruebas."
 }
