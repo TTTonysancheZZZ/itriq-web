@@ -1,5 +1,5 @@
 {
-  "version": "2.8.0",
+  "version": "2.9.0",
   "url": "https://github.com/TTTonysancheZZZ/itriq-descargas/releases/latest/download/ITRIQ-Windows-latest.exe",
-  "notes": "PRUÉBALA con tu show antes de usarla en un evento. Nuevo: EFECTOS EN PANTALLA en el modo VÍDEO y en CABINA (estrobo, flash, negro, blanco, color, RGB, invertir, temblor y congelar), con botonera, teclas ⇧1…⇧9, cue «Efecto de pantalla» y órdenes effect/…; nunca más de 3 destellos por segundo salvo permiso en Ajustes › Vídeo."
+  "notes": "PRUÉBALA con tu show antes de usarla en un evento. Nuevo: el modo VÍDEO renovado y más sencillo, igual que en el Mac: DIRECTO, COMPOSICIÓN y EDITOR, T-bar horizontal con CORTE y PASAR, cajón TRANSICIONES Y EFECTOS, pantalla simulada con sus lados y encuadre sobre la imagen, y columnas «En bucle» o «Una vez». Importante: un vídeo o una imagen que sea un acceso directo, un enlace o esté en una unidad de red ya no se copia al show: pon el archivo de verdad en este PC."
 }
